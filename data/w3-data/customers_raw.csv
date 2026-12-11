@@ -1,0 +1,1421 @@
+customer_id,signup_date,province,age_group,phone,email
+C0936,2026-01-17,Chonburi,25-34,0893508870,cust0936@mail.example
+C1268,2026-03-12,Chonburi,45+,0877539201,cust1268@mail.example
+C0532,2025-03-06,Chiang Mai,35-44,0800945790,cust0532@mail.example
+C0682,2025-07-15,Chiangmai,25-34,0865713154,cust0682@mail.example
+C1064,2026-02-03,Nonthaburi,25-34,0867920281,cust1064@mail.example
+C0541,2025-03-23,Nonthaburi,35-44,0841709729,cust0541@mail.example
+C0701,2024-10-06,Bangkok,35-44,0883618655,cust0701@mail.example
+C0948,2026-01-01,Bangkok,18-24,0831047339,cust0948@mail.example
+C0362,08/12/2025,Chiang Mai,18-24,0862087985,cust0362@mail.example
+C9028,2025-06-28,Nonthaburi,25-34,083-618-8205, cust0612@mail.example
+C0870,2025-12-06,Nonthaburi,25-34,0849731412,cust0870@mail.example
+C1315,2026-03-25,Bangkok,35-44,0869305419,cust1315@mail.example
+C0329,2024-06-20,Chiang Mai,,0819415856,cust0329@mail.example
+C1357,2026-02-25,Bangkok,18-24,0861285624,cust1357@mail.example
+C0431,2025-02-24,Bangkok,25-34,0869309068,cust0431@mail.example
+C0641,2024-11-10,Chiang Mai,25-34,0825651122,cust0641@mail.example
+C0165,2025-01-07,Chonburi,35-44,0887442962,cust0165@mail.example
+C0205,2025-12-10,Bangkok,,0837045754,cust0205@mail.example
+C0314,2024-03-14,Nonthaburi,25-34,0878046359,cust0314@mail.example
+C1024,2026-01-01,Khon Kaen,35-44,0814991799,cust1024@mail.example
+C0763,2025-04-05,Khon Kaen,35-44,088891986,cust0763@mail.example
+C0229,2024-05-31,Songkhla,45+,0843832096,cust0229@mail.example
+C0994,2026-01-04,Chiangmai,25-34,0801256761,cust0994@mail.example
+C1338,2026-02-16,Bangkok,,0860044114,cust1338@mail.example
+C0102,2025-10-12,Songkhla,45+,0869557020,cust0102@mail.example
+C0566,2024-09-25,Bangkok,45+,0891002661,cust0566@mail.example
+C0326,2025-07-12,Nonthaburi,25-34,0890289545,cust0326@mail.example
+C1279,2026-03-26,Songkhla,35-44,,cust1279@mail.example
+C0972,2026-01-16,Chiang Mai,35-44,0878381660,cust0972@mail.example
+C0018,2025-02-14,Chiang Mai,18-24,0842940090,cust0018@mail.example
+C0250,2025-11-18,Khon Kaen,35-44,0843487780,cust0250@mail.example
+C0586,2025-12-12,Bangkok,25-34,0867192014,cust0586@mail.example
+C1085,02/02/2026,Chiang Mai,35-44,0838079704,cust1085@mail.example
+C0958,2026-01-15,Bangkok,35-44,0887717276,cust0958@mail.example
+C9026,2026-02-13,Bangkok,35-44,084-842-9845, cust1160@mail.example
+C1098,2026-02-03,Bangkok,45+,0804437265,cust1098@mail.example
+C0547,2025-08-03,Bangkok,25-34,0898775939,cust0547@mail.example
+C0319,2024-11-23,Bangkok,18-24,0866220655,cust0319@mail.example
+C0732,2025-06-04,Chonburi,25-34,0823400603,cust0732@mail.example
+C0490,2024-05-02,Chonburi,18-24,0821993031,cust0490@mail.example
+C0111,2025-05-23,Bangkok,25-34,0858658304,cust0111@mail.example
+C1110,2026-02-01,Khon Kaen,25-34,0829072509,cust1110@mail.example
+C1242,2026-03-12,BKK,25-34,,cust1242@mail.example
+C0474,2025-03-03,Bangkok,18-24,,cust0474@mail.example
+C0485,2024-04-24,Bangkok,35-44,0873136336,cust0485@mail.example
+C1056,2026-02-15,Bangkok,45+,0886490855,cust1056@mail.example
+C1178,2026-03-11,Chiang Mai,18-24,0873173068,cust1178@mail.example
+C1206,2026-03-25,Chonburi,25-34,0833059383,cust1206@mail.example
+C1320,2026-01-09,Nonthaburi,18-24,0894475553,cust1320@mail.example
+C0142,2024-08-19,Bangkok,45+,0821047496,cust0142@mail.example
+C0064,2024-05-14,bangkok,18-24,0813920249,cust0064@mail.example
+C1356,2026-03-22,Chiang Mai,25-34,0865728843,cust1356@mail.example
+C1228,2026-03-02,Bangkok,25-34,0807978849,cust1228@mail.example
+C0096,2025-05-20,Bangkok,25-34,0889668247,cust0096@mail.example
+C0340,2024-12-27,Chiang Mai,25-34,0834016315,cust0340@mail.example
+C0900,2024-02-09,Bangkok,35-44,0801750702,cust0900@mail.example
+C0512,2024-05-15,Bangkok,25-34,0891154020,cust0512@mail.example
+C0634,2025-09-22,Nonthaburi,,0865688876,cust0634@mail.example
+C0883,2025-07-30,Chonburi,25-34,0847635335,cust0883@mail.example
+C0971,2026-01-01,Chiang Mai,25-34,0871819350,cust0971@mail.example
+C0542,2568-11-20,Bangkok,25-34,0842506847,cust0542@mail.example
+C0798,2024-08-17,Khon Kaen,25-34,0885320909,cust0798@mail.example
+C0674,2024-07-18,Bangkok,35-44,0830803919,cust0674@mail.example
+C0901,2026-01-10,bangkok,35-44,0862949020,cust0901@mail.example
+C0119,2025-06-09,Nonthaburi,35-44,0823588290,cust0119@mail.example
+C0370,2024-04-06,Chiangmai,35-44,083754004,cust0370@mail.example
+C0612,2025-06-28,Nonthaburi,25-34,,cust0612@mail.example
+C0112,2024-05-29,Khonkaen,25-34,0811760960,cust0112@mail.example
+C0260,2567-04-04,Bangkok,45+,0811692951,cust0260@mail.example
+C1124,2026-02-01,Chiang Mai,18-24,0888706220,cust1124@mail.example
+C0014,2024-08-05,Chiang Mai,18-24,,cust0014@mail.example
+C0962,2026-01-03,Chiang Mai,25-34,0803814047,cust0962@mail.example
+C0284,2024-08-16,nonthaburi,35-44,082794330,cust0284@mail.example
+C0173,2024-11-01,Bangkok,18-24,0805761103,cust0173@mail.example
+C0448,2025-03-13,Nonthaburi,25-34,0814332228,cust0448@mail.example
+C0035,2025-01-26,Songkhla,25-34,0829856256,cust0035@mail.example
+C1354,2026-02-27,nonthaburi,25-34,0897018392,cust1354@mail.example
+C0411,2024-02-29,Bangkok,25-34,0843651574,cust0411@mail.example
+C1011,2026-01-11,Khon Kaen,25-34,0838230299,cust1011@mail.example
+C1231,2026-03-03,Chiang Mai,45+,0821954103,cust1231@mail.example
+C0186,2024-07-05,nonthaburi,18-24,0838604779,cust0186@mail.example
+C0514,2025-08-31,Bangkok,25-34,,cust0514@mail.example
+C0187,2024-04-05,Nonthaburi,35-44,0863825195,cust0187@mail.example
+C0327,2025-08-12,Bangkok,18-24,0871911400,cust0327@mail.example
+C0059,22/06/2024,Chiang Mai,18-24,,cust0059@mail.example
+C0565,04/04/2024,Bangkok,18-24,0815935263,cust0565@mail.example
+C0604,2025-03-03,Songkhla,18-24,0816388785,cust0604@mail.example
+C0025,2025-06-12,Songkhla,25-34,0855062864,cust0025@mail.example
+C0016,2025-03-30,BKK,25-34,0821329383,cust0016@mail.example
+C0714,2024-02-14,Bangkok,25-34,0844578908,cust0714@mail.example
+C0410,2025-09-29,Bangkok,25-34,0801937000,cust0410@mail.example
+C0147,2025-07-16,Bangkok,45+,0858861389,cust0147@mail.example
+C0531,2025-10-30,Nonthaburi,25-34,0840511727,cust0531@mail.example
+C0286,2024-04-02,Nonthaburi,18-24,0868548140,cust0286@mail.example
+C1351,2026-01-13,Khon Kaen,25-34,0813183113,cust1351@mail.example
+C1123,2026-02-08,Bangkok,,0875928601,cust1123@mail.example
+C0010,2024-11-24,Chiang Mai,45+,0818601136,cust0010@mail.example
+C1049,2026-02-06,bangkok,25-34,0854645515,cust1049@mail.example
+C0493,2024-10-30,Nonthaburi,35-44,,cust0493@mail.example
+C1291,2026-03-17,Bangkok,25-34,0889949680,cust1291@mail.example
+C0453,2024-02-14,Bangkok,25-34,0829495224,cust0453@mail.example
+C1073,2026-02-15,Bangkok,18-24,0846244783,cust1073@mail.example
+C0969,2026-01-01,bangkok,25-34,0881649160,cust0969@mail.example
+C0295,2025-05-12,Bangkok,35-44,0888546862,cust0295@mail.example
+C1230,2026-03-16,Songkhla,25-34,0870770129,cust1230@mail.example
+C0211,2025-06-03,Songkhla,25-34,0808654356,cust0211@mail.example
+C0371,11/02/2024,Bangkok,18-24,0894127018,cust0371@mail.example
+C0934,2026-01-08,Chonburi,18-24,0896803818,cust0934@mail.example
+C0047,2024-02-27,Chonburi,18-24,0865427431,cust0047@mail.example
+C0636,2024-12-13,Nonthaburi,45+,0823650042,cust0636@mail.example
+C1283,2026-03-13,BKK,35-44,,cust1283@mail.example
+C0639,2025-09-30,Khon Kaen,35-44,0874044495,cust0639@mail.example
+C0378,2024-07-31,Bangkok,,0861453059,cust0378@mail.example
+C1326,2026-02-28,Khon Kaen,35-44,0881546226,cust1326@mail.example
+C0100,2025-05-22,Bangkok,18-24,0855673944,cust0100@mail.example
+C1229,2026-03-01,Bangkok,45+,0803839571,cust1229@mail.example
+C0242,26/08/2025,Bangkok,18-24,0845969198,cust0242@mail.example
+C1171,2026-03-17,Chiang Mai,18-24,0828531213,cust1171@mail.example
+C0526,2024-11-25,Bangkok,18-24,0872503596,cust0526@mail.example
+C1070,2026-02-03,Bangkok,18-24,0819924305,cust1070@mail.example
+C0549,2024-06-06,Chonburi,,0824209934,cust0549@mail.example
+C0743,2025-05-10,Khon Kaen,35-44,0829735323,cust0743@mail.example
+C0721,2025-12-19,Bangkok,,0882734281,cust0721@mail.example
+C0949,2026-01-16,Bangkok,35-44,0838064247,cust0949@mail.example
+C1090,2026-02-04,Songkhla,35-44,0837069126,cust1090@mail.example
+C0099,2024-07-04,Nonthaburi,45+,0847204528,cust0099@mail.example
+C9021,2025-04-23,Nonthaburi,18-24,082-838-0338,CUST0271@MAIL.EXAMPLE
+C0511,2024-03-17,Chonburi,45+,0806252050,cust0511@mail.example
+C0309,2568-03-22,Bangkok ,25-34,0819201697,cust0309@mail.example
+C0427,2025-05-19,Chiang Mai,18-24,0874772806,cust0427@mail.example
+C0446,2024-08-03,Khon Kaen,45+,0823789506,cust0446@mail.example
+C0114,2025-06-14,bangkok,35-44,0839231436,cust0114@mail.example
+C0052,2024-09-19,Chonburi,18-24,0822268260,cust0052@mail.example
+C0364,2025-04-05,Chiang Mai,18-24,0839084554,cust0364@mail.example
+C1266,2026-03-06,Khon Kaen,25-34,0822885959,cust1266@mail.example
+C0475,2025-12-22,Nonthaburi,45+,0881596333,cust0475@mail.example
+C0669,2025-09-11,Bangkok,18-24,0865571051,cust0669@mail.example
+C0903,2026-01-17,bangkok,35-44,0817328680,cust0903@mail.example
+C1269,2026-03-06,Bangkok,35-44,0885001775,cust1269@mail.example
+C0736,2024-06-03,Chiang Mai,45+,0864391929,cust0736@mail.example
+C9013,2026-01-01,Chiang Mai,25-34,088-271-0150,CUST0913@MAIL.EXAMPLE
+C0180,2025-02-04,Bangkok,25-34,0837680409,cust0180@mail.example
+C0393,2025-08-25,Bangkok,25-34,0856039358,cust0393@mail.example
+C1318,2026-01-21,Khonkaen,25-34,0855277664,cust1318@mail.example
+C0559,2024-12-28,Chiang Mai,18-24,0890989520,cust0559@mail.example
+C0620,2024-09-11,Bangkok,25-34,0831675797,cust0620@mail.example
+C0761,2024-05-11,Chonburi,35-44,0864482851,cust0761@mail.example
+C0782,2025-01-22,Bangkok ,25-34,0868088602,cust0782@mail.example
+C0021,2025-06-20,Khon Kaen,35-44,0873276001,cust0021@mail.example
+C1050,2026-02-19,Chonburi,35-44,0843010004,cust1050@mail.example
+C9024,2024-05-15,Nonthaburi,18-24,080279553, cust0704@mail.example
+C0301,2025-08-24,Bangkok,18-24,0826362468,cust0301@mail.example
+C0703,2024-08-23,Bangkok,35-44,0892831453,cust0703@mail.example
+C1199,2026-03-12,Chonburi,18-24,0893606886,cust1199@mail.example
+C1358,2026-02-23,nonthaburi,25-34,0868514502,cust1358@mail.example
+C0661,2024-07-01,Nonthaburi,,0833104937,cust0661@mail.example
+C0663,2568-05-09,Khon Kaen,18-24,0806342230,cust0663@mail.example
+C9015,2024-04-27,Chonburi,,089-184-2014,CUST0631@MAIL.EXAMPLE
+C0534,2024-03-13,Bangkok,18-24,0875450001,cust0534@mail.example
+C0803,2024-12-13,Khon Kaen,18-24,0857355956,cust0803@mail.example
+C1134,2026-02-02,Nonthaburi,35-44,0843310280,cust1134@mail.example
+C0913,2026-01-01,Chiang Mai,25-34,0882710150,cust0913@mail.example
+C1019,2026-01-13,Nonthaburi,18-24,0827179984,cust1019@mail.example
+C0873,2024-11-22,Chonburi,18-24,0840143410,cust0873@mail.example
+C0129,2024-07-27,Bangkok,18-24,0846589409,cust0129@mail.example
+C1195,2026-03-02,Bangkok,18-24,0856697208,cust1195@mail.example
+C0390,2025-05-04,Chiang Mai,,0836534132,cust0390@mail.example
+C1339,2026-02-23,Songkhla,18-24,081705314,cust1339@mail.example
+C0650,2025-08-07,Nonthaburi,35-44,0841028953,cust0650@mail.example
+C0395,2025-04-20,Nonthaburi,35-44,0805887614,cust0395@mail.example
+C0947,2026-01-08,BKK,18-24,0845637221,cust0947@mail.example
+C0991,2026-01-11,Bangkok,25-34,0856836212,cust0991@mail.example
+C0253,2025-02-28,Nonthaburi,35-44,0852633238,cust0253@mail.example
+C0463,2024-09-25,Chonburi,25-34,0867181361,cust0463@mail.example
+C9019,2025-01-23,Chiang Mai,25-34,080-058-5803,CUST0821@MAIL.EXAMPLE
+C0622,2024-06-26,BKK,35-44,0896088249,cust0622@mail.example
+C0718,2024-03-15,Chonburi,18-24,0881067464,cust0718@mail.example
+C1294,2026-03-07,Songkhla,35-44,0821824416,cust1294@mail.example
+C0451,2025-01-14,Bangkok,18-24,083154622,cust0451@mail.example
+C0507,2024-10-17,Chiang Mai,25-34,0856407367,cust0507@mail.example
+C1287,2026-03-06,Khon Kaen,35-44,,cust1287@mail.example
+C1211,2026-03-18,Khon Kaen,25-34,0858025321,cust1211@mail.example
+C0790,2025-01-19,Bangkok,45+,0802291109,cust0790@mail.example
+C0651,2024-04-17,Khon Kaen,25-34,0825862408,cust0651@mail.example
+C1233,2026-03-08,Bangkok,,0822808047,cust1233@mail.example
+C0408,2024-04-13,Chonburi,,0819040092,cust0408@mail.example
+C0109,2024-06-22,Nonthaburi,35-44,0813389027,cust0109@mail.example
+C0582,2024-07-06,Khon Kaen,45+,0887374863,cust0582@mail.example
+C1323,2026-03-14,Chonburi,25-34,0856119888,cust1323@mail.example
+C0839,2024-12-28,Bangkok,25-34,0812001866,cust0839@mail.example
+C0325,2025-06-18,Chonburi,35-44,0878776875,cust0325@mail.example
+C0688,2024-10-09,Khon Kaen,18-24,0845002239,cust0688@mail.example
+C0867,2025-12-12,Bangkok,25-34,0837110698,cust0867@mail.example
+C0208,2024-06-08,Chiang Mai,35-44,0893476283,cust0208@mail.example
+C0834,2024-12-08,Bangkok,18-24,0808276075,cust0834@mail.example
+C1344,2026-03-20,Chiang Mai,18-24,0884992454,cust1344@mail.example
+C0386,2024-10-03,Bangkok,18-24,,cust0386@mail.example
+C1197,2026-03-04,Bangkok,18-24,0896005785,cust1197@mail.example
+C9002,2026-02-05,Bangkok,35-44,080-707-3579, cust1151@mail.example
+C1246,2026-03-26,Khon Kaen,18-24,0858648880,cust1246@mail.example
+C1029,14/01/2026,Chiangmai,35-44,0805673204,cust1029@mail.example
+C0774,2024-11-22,Bangkok,25-34,0877820763,cust0774@mail.example
+C0128,2024-03-17,Nonthaburi,25-34,0851610426,cust0128@mail.example
+C0789,2025-04-24,Chonburi,25-34,0897917698,cust0789@mail.example
+C0981,03/01/2026,Bangkok ,35-44,0838429000,cust0981@mail.example
+C1111,2026-02-14,Chiang Mai,25-34,0806632016,cust1111@mail.example
+C0432,2025-07-30,chiang mai,25-34,0847480755,cust0432@mail.example
+C0649,2024-02-26,Chonburi,,0896862334,cust0649@mail.example
+C1057,2026-02-08,Chiang Mai,18-24,0838269128,cust1057@mail.example
+C0352,2024-11-27,Chonburi,35-44,0856767168,cust0352@mail.example
+C0005,2024-07-27,Nonthaburi,35-44,0833913269,cust0005@mail.example
+C0171,2025-11-16,Songkhla,35-44,0896430353,cust0171@mail.example
+C0061,2025-08-07,Songkhla,25-34,0812029719,cust0061@mail.example
+C0519,2025-07-26,Nonthaburi,25-34,0802698415,cust0519@mail.example
+C0665,2025-05-23,Khon Kaen,35-44,0825527781,cust0665@mail.example
+C0861,2025-06-01,Bangkok,18-24,0821757086,cust0861@mail.example
+C0667,2025-05-16,Songkhla,35-44,0860218898,cust0667@mail.example
+C0190,2025-06-06,Chiang Mai,18-24,0890086919,cust0190@mail.example
+C0778,2024-01-25,Songkhla,25-34,0879036936,cust0778@mail.example
+C1084,2026-02-05,Bangkok,25-34,0845098625,cust1084@mail.example
+C1138,2026-02-04,Chonburi,25-34,0857522942,cust1138@mail.example
+C0504,2024-10-06,Chonburi,35-44,0846278282,cust0504@mail.example
+C0384,2025-09-26,Bangkok,45+,0859820572,cust0384@mail.example
+C0347,2025-04-23,Bangkok,35-44,0892158166,cust0347@mail.example
+C0978,2026-01-22,Bangkok,25-34,0809963488,cust0978@mail.example
+C0355,2025-04-05,Chonburi,45+,0878499641,cust0355@mail.example
+C0276,2025-06-15,Chiang Mai,35-44,0848476931,cust0276@mail.example
+C9006,2024-02-27,Khon Kaen,,087-006-1851, cust0702@mail.example
+C0987,2026-01-11,Chiang Mai,25-34,0855380951,cust0987@mail.example
+C1088,2026-02-23,Khon Kaen,25-34,0842456424,cust1088@mail.example
+C0569,2025-03-22,Nonthaburi,35-44,0817430244,cust0569@mail.example
+C0973,2026-01-05,Nonthaburi,18-24,0800022787,cust0973@mail.example
+C0755,2025-11-19,Bangkok,45+,0807131012,cust0755@mail.example
+C0028,2024-01-22,Nonthaburi,18-24,0850509035,cust0028@mail.example
+C1336,2026-01-13,chiang mai,35-44,0831736016,cust1336@mail.example
+C0884,2024-03-23,Khon Kaen,18-24,0801751291,cust0884@mail.example
+C0675,2024-06-13,Chonburi,18-24,0837896153,cust0675@mail.example
+C0684,2025-05-11,Nonthaburi,25-34,0830379326,cust0684@mail.example
+C0416,2025-01-01,Chiang Mai,35-44,0824830045,cust0416@mail.example
+C0214,2025-01-28,nonthaburi,45+,0807889373,cust0214@mail.example
+C0044,2024-01-31,Bangkok,25-34,0807574308,cust0044@mail.example
+C0879,2025-01-05,Nonthaburi,18-24,0858835920,cust0879@mail.example
+C0415,2024-02-06,Bangkok,35-44,0828799284,cust0415@mail.example
+C0263,2024-01-26,Khon Kaen,25-34,0836424012,cust0263@mail.example
+C0264,2025-10-23,Bangkok,,0864061832,cust0264@mail.example
+C0607,2024-06-29,chiang mai,,0835034960,cust0607@mail.example
+C0152,2025-05-18,Bangkok,25-34,0813661480,cust0152@mail.example
+C0200,12/01/2024,Chiang Mai,35-44,0879398633,cust0200@mail.example
+C1129,2026-02-05,Chiang Mai,25-34,0813689146,cust1129@mail.example
+C1262,2026-03-01,Songkhla,25-34,0825511331,cust1262@mail.example
+C1163,2026-02-10,bangkok,18-24,0863082526,cust1163@mail.example
+C0975,2026-01-15,Bangkok,25-34,,cust0975@mail.example
+C1363,2026-01-17,Bangkok,35-44,0873983130,cust1363@mail.example
+C0285,2024-04-18,Bangkok,25-34,0824795159,cust0285@mail.example
+C1331,2026-01-13,Nonthaburi,45+,0866333441,cust1331@mail.example
+C0217,2024-11-09,Chiang Mai,18-24,0809851151,cust0217@mail.example
+C0926,2026-01-30,Khonkaen,25-34,0853159360,cust0926@mail.example
+C0254,2024-02-21,Khon Kaen,45+,,cust0254@mail.example
+C0153,2025-12-15,Bangkok,18-24,0811545004,cust0153@mail.example
+C0195,2024-09-22,Khon Kaen,35-44,0876308241,cust0195@mail.example
+C0769,2024-12-25,Nonthaburi,25-34,0803673776,cust0769@mail.example
+C0069,02/08/2024,Chonburi,25-34,0852704560,cust0069@mail.example
+C0472,2025-04-18,Bangkok,,0845631239,cust0472@mail.example
+C1140,2026-02-01,Chiang Mai,25-34,0834427150,cust1140@mail.example
+C1180,2026-03-03,Bangkok,18-24,0882567749,cust1180@mail.example
+C0643,2024-12-28,Bangkok,18-24,,cust0643@mail.example
+C9012,2026-01-01,Bangkok,25-34,088-164-9160, cust0969@mail.example
+C0241,2025-01-05,Bangkok,35-44,0896533790,cust0241@mail.example
+C0838,2025-08-09,Khon Kaen,25-34,0867543580,cust0838@mail.example
+C0188,2025-03-01,nonthaburi,35-44,0823646444,cust0188@mail.example
+C0699,2025-01-17,Bangkok,25-34,0815597924,cust0699@mail.example
+C0413,2024-09-20,Khon Kaen,25-34,0806165290,cust0413@mail.example
+C0942,2026-01-15,Chiang Mai,,0814353423,cust0942@mail.example
+C1353,2026-01-07,Nonthaburi,25-34,0842279739,cust1353@mail.example
+C1118,2026-02-02,Chonburi,25-34,0830241384,cust1118@mail.example
+C1258,2026-03-25,Bangkok,35-44,0869534889,cust1258@mail.example
+C1046,2026-02-05,Songkhla,25-34,0835975961,cust1046@mail.example
+C0700,28/10/2025,Chiang Mai,25-34,0858130207,cust0700@mail.example
+C0957,2026-01-04,Nonthaburi,18-24,0815741415,cust0957@mail.example
+C0110,2025-05-04,Songkhla,45+,0814313220,cust0110@mail.example
+C1232,2026-03-20,Khon Kaen,25-34,0835208616,cust1232@mail.example
+C0123,2024-07-06,Bangkok,35-44,0840948729,cust0123@mail.example
+C0968,2026-01-05,Chiang Mai,35-44,0846228324,cust0968@mail.example
+C0281,2024-05-02,Bangkok,25-34,0818528990,cust0281@mail.example
+C0833,2025-06-04,Chiang Mai,45+,,cust0833@mail.example
+C9011,2026-03-02,Bangkok,45+,085-823-5019,CUST1167@MAIL.EXAMPLE
+C1257,2026-03-01,Chonburi,35-44,0882607377,cust1257@mail.example
+C0351,2025-05-08,Bangkok,25-34,0820758714,cust0351@mail.example
+C0836,2025-03-02,Nonthaburi,18-24,0813970520,cust0836@mail.example
+C1026,2026-01-17,Chonburi,18-24,0824443149,cust1026@mail.example
+C0508,2025-06-09,nonthaburi,45+,0884817776,cust0508@mail.example
+C0986,2026-01-03,Songkhla,25-34,0812799469,cust0986@mail.example
+C1300,2026-02-24,Bangkok ,18-24,0852742452,cust1300@mail.example
+C0068,2024-04-12,Songkhla,35-44,0879418770,cust0068@mail.example
+C0937,2026-01-14,Chonburi,25-34,0847838310,cust0937@mail.example
+C0368,2024-12-10,Chiang Mai,25-34,0852408271,cust0368@mail.example
+C0717,2025-11-09,Bangkok,25-34,0822446860,cust0717@mail.example
+C0716,2025-12-02,Chonburi,35-44,0850674180,cust0716@mail.example
+C1361,2026-03-17,Bangkok,25-34,0858337692,cust1361@mail.example
+C9017,2024-03-15,Chonburi,18-24,088-106-7464,CUST0718@MAIL.EXAMPLE
+C0505,2025-03-28,Bangkok,18-24,085919644,cust0505@mail.example
+C0469,2024-02-22,Chiang Mai,25-34,0875380612,cust0469@mail.example
+C0489,2024-12-17,Bangkok ,18-24,0845806177,cust0489@mail.example
+C1340,2026-02-02,Chiang Mai,45+,0872834537,cust1340@mail.example
+C0709,2025-03-21,Khon Kaen,,0869148428,cust0709@mail.example
+C0331,2024-11-08,Bangkok,25-34,0849369548,cust0331@mail.example
+C0379,2024-09-10,Chonburi,35-44,0805942184,cust0379@mail.example
+C1213,2026-03-12,Bangkok,18-24,0897459834,cust1213@mail.example
+C0880,2024-08-20,Nonthaburi,25-34,0805841716,cust0880@mail.example
+C0126,2025-04-15,Chonburi,25-34,0821362451,cust0126@mail.example
+C0373,2024-01-28,Khon Kaen,18-24,0818151828,cust0373@mail.example
+C1305,2026-03-15,Bangkok,25-34,0843656143,cust1305@mail.example
+C0706,2568-04-01,Chonburi,25-34,0861615670,cust0706@mail.example
+C0397,2025-03-12,Bangkok,25-34,0892533903,cust0397@mail.example
+C0290,2024-01-22,Chiang Mai,25-34,,cust0290@mail.example
+C0783,2024-11-11,Nonthaburi,25-34,,cust0783@mail.example
+C0757,2025-08-25,Songkhla,25-34,0822400471,cust0757@mail.example
+C0748,2024-01-07,Chiang Mai,35-44,0868316129,cust0748@mail.example
+C0054,2024-04-08,Khon Kaen,25-34,0832747346,cust0054@mail.example
+C0417,2025-04-07,Songkhla,25-34,0836724735,cust0417@mail.example
+C0882,29/05/2025,BKK,25-34,0854643394,cust0882@mail.example
+C0653,2025-11-13,Nonthaburi,25-34,0863374003,cust0653@mail.example
+C0041,2025-09-24,Nonthaburi,25-34,0826911226,cust0041@mail.example
+C0631,2024-04-27,Chonburi,35-44,0891842014,cust0631@mail.example
+C0780,2025-08-27,Nonthaburi,35-44,0839774137,cust0780@mail.example
+C0494,2025-10-29,Nonthaburi,18-24,0837344076,cust0494@mail.example
+C1135,2026-02-06,Bangkok,18-24,,cust1135@mail.example
+C0084,2024-08-09,Chonburi,45+,0851672977,cust0084@mail.example
+C0116,2025-11-22,Chiang Mai,45+,0805494073,cust0116@mail.example
+C1095,2026-02-03,Bangkok,25-34,0823262461,cust1095@mail.example
+C0345,2024-11-05,Chonburi,25-34,0848934576,cust0345@mail.example
+C1307,2026-02-14,Bangkok,45+,082882815,cust1307@mail.example
+C0599,2024-02-24,Songkhla,25-34,089583192,cust0599@mail.example
+C1256,2026-03-01,Songkhla,18-24,0802013429,cust1256@mail.example
+C9036,2026-02-01,Songkhla,25-34,084-808-9869, cust1159@mail.example
+C1183,2026-03-01,Khon Kaen,25-34,081625565,cust1183@mail.example
+C0591,2024-10-08,Nonthaburi,35-44,0880195159,cust0591@mail.example
+C0756,2024-03-07,Bangkok,35-44,0836588252,cust0756@mail.example
+C0468,2024-09-25,Khonkaen,25-34,0863380936,cust0468@mail.example
+C0097,2025-11-06,Nonthaburi,45+,0840957499,cust0097@mail.example
+C9005,2568-04-16,nonthaburi,18-24,088-085-5686,CUST0853@MAIL.EXAMPLE
+C1293,2026-03-22,Chonburi,18-24,0855493827,cust1293@mail.example
+C0501,2025-08-29,Bangkok,45+,0841830205,cust0501@mail.example
+C0049,2024-08-21,Chonburi,25-34,0878720114,cust0049@mail.example
+C0694,2024-03-17,Songkhla,45+,085708573,cust0694@mail.example
+C1204,2026-03-10,Nonthaburi,25-34,0873597816,cust1204@mail.example
+C0154,2025-03-06,Nonthaburi,45+,0817832370,cust0154@mail.example
+C0238,2024-05-30,Khon Kaen,35-44,0847613699,cust0238@mail.example
+C0055,2025-09-01,Nonthaburi,45+,0822440909,cust0055@mail.example
+C0124,2025-10-10,Chonburi,45+,0861083969,cust0124@mail.example
+C0135,2025-08-14,Chonburi,25-34,0812640599,cust0135@mail.example
+C0269,19/09/2025,Chiang Mai,35-44,0802711280,cust0269@mail.example
+C0098,2024-09-15,Bangkok,25-34,0856313130,cust0098@mail.example
+C0221,2025-10-10,Chonburi,25-34,0876531073,cust0221@mail.example
+C0042,2025-10-26,Songkhla,45+,,cust0042@mail.example
+C0896,2024-07-22,Songkhla,35-44,0833330248,cust0896@mail.example
+C0433,2025-08-01,Nonthaburi,25-34,0898510502,cust0433@mail.example
+C0771,2024-09-12,Chonburi,18-24,,cust0771@mail.example
+C0740,2024-09-29,Chonburi,25-34,0840510805,cust0740@mail.example
+C1267,2026-03-09,Chonburi,25-34,0834269555,cust1267@mail.example
+C0849,2025-09-20,Chonburi,45+,,cust0849@mail.example
+C0013,2025-04-21,Nonthaburi,45+,0819086245,cust0013@mail.example
+C1321,2026-03-27,Songkhla,,0823810537,cust1321@mail.example
+C0518,2024-06-20,Songkhla,25-34,0834674115,cust0518@mail.example
+C1149,2026-02-02,Chonburi,35-44,0847350084,cust1149@mail.example
+C0618,2024-07-18,Chonburi,25-34,0851676162,cust0618@mail.example
+C0719,2025-12-13,Bangkok,35-44,0872036754,cust0719@mail.example
+C0698,2025-03-28,Bangkok,25-34,0803431600,cust0698@mail.example
+C1272,2026-03-07,Chiang Mai,18-24,0839778615,cust1272@mail.example
+C0818,2024-09-27,Nonthaburi,25-34,0889172635,cust0818@mail.example
+C0499,19/03/2025,Bangkok,25-34,0861424807,cust0499@mail.example
+C0452,13/10/2024,Bangkok,18-24,0869750482,cust0452@mail.example
+C1083,2026-02-21,Chiang Mai,35-44,0813908891,cust1083@mail.example
+C0864,2025-05-29,Khonkaen,25-34,0865039684,cust0864@mail.example
+C1275,2026-03-17,Khon Kaen,25-34,084299229,cust1275@mail.example
+C0747,2024-12-06,Songkhla,18-24,0873519618,cust0747@mail.example
+C0644,2024-09-30,Nonthaburi,18-24,0879415528,cust0644@mail.example
+C1278,2026-03-13,Songkhla,35-44,0891678339,cust1278@mail.example
+C0652,2025-09-14,bangkok,35-44,0841337053,cust0652@mail.example
+C0337,2024-12-11,Nonthaburi,35-44,,cust0337@mail.example
+C0233,2024-01-30,chiang mai,25-34,0841727733,cust0233@mail.example
+C0535,2024-04-28,Chiang Mai,35-44,0867167197,cust0535@mail.example
+C1301,2026-01-22,Khon Kaen,18-24,0806696564,cust1301@mail.example
+C1028,2026-01-07,Chonburi,45+,0850768439,cust1028@mail.example
+C0800,19/06/2025,Khon Kaen,18-24,0870329647,cust0800@mail.example
+C0298,2024-06-24,Bangkok,35-44,0804282389,cust0298@mail.example
+C0766,2024-03-09,Chonburi,18-24,0887001633,cust0766@mail.example
+C1312,2026-03-04,Bangkok,,0833921529,cust1312@mail.example
+C0792,2024-02-20,Bangkok,35-44,080408841,cust0792@mail.example
+C0206,2024-09-30,Bangkok,25-34,0823558503,cust0206@mail.example
+C0548,2024-02-20,Chiang Mai,25-34,0815174762,cust0548@mail.example
+C0398,2025-04-24,Chiang Mai,18-24,0859331676,cust0398@mail.example
+C0799,2024-11-10,Nonthaburi,25-34,0858787883,cust0799@mail.example
+C0502,2024-03-18,Chonburi,35-44,0861551324,cust0502@mail.example
+C0801,2024-10-04,Chiang Mai,,0892029364,cust0801@mail.example
+C1189,2026-03-07,Nonthaburi,25-34,0807573830,cust1189@mail.example
+C0672,2024-04-16,Khon Kaen,35-44,0831960976,cust0672@mail.example
+C0886,2567-04-02,Bangkok,35-44,0802476115,cust0886@mail.example
+C0666,2024-11-21,Songkhla,35-44,0802531478,cust0666@mail.example
+C0455,2024-10-09,Nonthaburi,18-24,0894547637,cust0455@mail.example
+C0638,2025-08-27,Songkhla,18-24,0821787456,cust0638@mail.example
+C0608,2025-02-05,Bangkok,35-44,0866766338,cust0608@mail.example
+C0859,2024-09-13,Bangkok,45+,0877103182,cust0859@mail.example
+C1075,2026-02-06,Chiang Mai,45+,0843046666,cust1075@mail.example
+C0611,2025-02-03,Bangkok,,0805909358,cust0611@mail.example
+C0596,2025-08-18,Bangkok,25-34,0867252349,cust0596@mail.example
+C0158,2024-09-27,Songkhla,25-34,0872936980,cust0158@mail.example
+C0479,2024-05-07,Nonthaburi,18-24,0880922323,cust0479@mail.example
+C1222,14/03/2026,Bangkok,35-44,0866669339,cust1222@mail.example
+C0141,2024-08-02,Chiang Mai,,0891147274,cust0141@mail.example
+C0161,2024-06-01,Khon Kaen,,0855725836,cust0161@mail.example
+C0306,2024-05-29,Bangkok,18-24,0847293060,cust0306@mail.example
+C1047,2569-02-02,Chonburi,35-44,0864265474,cust1047@mail.example
+C1200,2026-03-13,Khonkaen,35-44,0888637914,cust1200@mail.example
+C9023,2024-01-07,Chonburi,25-34,088-975-3952,CUST0022@MAIL.EXAMPLE
+C0396,2024-10-19,Bangkok,35-44,0896768131,cust0396@mail.example
+C0772,2567-01-17,Nonthaburi,45+,0897273156,cust0772@mail.example
+C0400,2024-04-03,Khon Kaen,35-44,0893933531,cust0400@mail.example
+C0894,18/06/2025,Nonthaburi,,0847150874,cust0894@mail.example
+C0588,2024-05-04,Chonburi,35-44,0876319122,cust0588@mail.example
+C1038,2026-02-06,Khon Kaen,25-34,0876035353,cust1038@mail.example
+C0916,2026-01-24,Chiang Mai,45+,0849657606,cust0916@mail.example
+C0225,2024-12-23,Bangkok,35-44,0831715983,cust0225@mail.example
+C1059,2026-02-09,Chonburi,25-34,,cust1059@mail.example
+C1184,2026-03-10,Khon Kaen,35-44,,cust1184@mail.example
+C0356,2024-05-16,Bangkok,35-44,0857154578,cust0356@mail.example
+C0656,2025-08-29,Khon Kaen,35-44,0841514671,cust0656@mail.example
+C0919,2026-01-10,Bangkok,25-34,,cust0919@mail.example
+C0784,2025-04-04,Khon Kaen,45+,0896923072,cust0784@mail.example
+C1335,2026-02-16,Khon Kaen,45+,0879394543,cust1335@mail.example
+C0575,2024-09-13,Songkhla,18-24,,cust0575@mail.example
+C0745,2024-11-16,Bangkok ,25-34,0839770048,cust0745@mail.example
+C0458,2024-12-24,Nonthaburi,25-34,0804611418,cust0458@mail.example
+C0027,2025-05-31,Songkhla,18-24,0879730038,cust0027@mail.example
+C1052,2026-02-04,Bangkok,25-34,0821957796,cust1052@mail.example
+C0359,2025-11-07,Songkhla,35-44,,cust0359@mail.example
+C0279,2024-03-06,Bangkok,25-34,0895947005,cust0279@mail.example
+C1362,2026-03-03,Chiang Mai,25-34,0837575875,cust1362@mail.example
+C1309,2026-03-06,Bangkok,35-44,0874424678,cust1309@mail.example
+C0004,2024-10-09,Khon Kaen,35-44,0808857680,cust0004@mail.example
+C0024,2024-10-06,bangkok,25-34,0852234327,cust0024@mail.example
+C1245,2026-03-04,BKK,25-34,0849851487,cust1245@mail.example
+C0557,2024-08-16,Chiang Mai,45+,0887675298,cust0557@mail.example
+C0348,2024-06-29,Khon Kaen,45+,0878447955,cust0348@mail.example
+C0887,2024-01-24,Bangkok,35-44,0879389979,cust0887@mail.example
+C1298,2026-03-02,Nonthaburi,25-34,0879862747,cust1298@mail.example
+C0464,2025-10-25,Bangkok,35-44,0859506495,cust0464@mail.example
+C0923,2026-01-12,Khon Kaen,18-24,0844874923,cust0923@mail.example
+C1154,2026-02-06,Songkhla,35-44,0855789925,cust1154@mail.example
+C0447,2024-11-19,Chiang Mai,18-24,0879129174,cust0447@mail.example
+C0598,2025-08-24,Khon Kaen,25-34,0860962479,cust0598@mail.example
+C0956,2026-01-05,Chiang Mai,25-34,0853763559,cust0956@mail.example
+C1265,2026-03-01,Nonthaburi,25-34,0857833774,cust1265@mail.example
+C0380,2025-11-06,Chonburi,25-34,0853256222,cust0380@mail.example
+C1042,2026-02-08,Nonthaburi,18-24,0879368663,cust1042@mail.example
+C0375,2025-03-18,nonthaburi,,0839014460,cust0375@mail.example
+C1226,2026-03-10,Bangkok,25-34,0824293019,cust1226@mail.example
+C1072,2026-02-01,Chonburi,35-44,0814097658,cust1072@mail.example
+C0537,2025-07-01,Bangkok,25-34,0814894593,cust0537@mail.example
+C0840,2024-05-27,Bangkok,25-34,0899884050,cust0840@mail.example
+C0738,2025-02-23,Chiang Mai,18-24,0813979970,cust0738@mail.example
+C0562,2024-08-25,Khon Kaen,25-34,0854123425,cust0562@mail.example
+C0232,2025-08-11,nonthaburi,45+,0816477916,cust0232@mail.example
+C0148,2025-05-08,Chonburi,45+,,cust0148@mail.example
+C0383,2024-09-01,Chiang Mai,18-24,0891781119,cust0383@mail.example
+C0168,2025-03-11,Chiang Mai,25-34,0841595534,cust0168@mail.example
+C0073,2024-05-31,Khon Kaen,35-44,0822968761,cust0073@mail.example
+C0071,2025-11-08,Chonburi,18-24,,cust0071@mail.example
+C1161,2026-02-23,Nonthaburi,25-34,0883600457,cust1161@mail.example
+C0603,2025-10-15,Khon Kaen,25-34,0880725434,cust0603@mail.example
+C0172,2025-12-02,Songkhla,25-34,0881124143,cust0172@mail.example
+C0131,2024-04-10,Songkhla,25-34,0838142642,cust0131@mail.example
+C0169,2024-09-05,Nonthaburi,18-24,0805975799,cust0169@mail.example
+C0265,2025-11-02,Khon Kaen,,0867717480,cust0265@mail.example
+C0705,2025-09-25,Khon Kaen,25-34,0818602752,cust0705@mail.example
+C0659,2025-05-10,Chiang Mai,25-34,0801060265,cust0659@mail.example
+C9034,2024-02-16,Bangkok,25-34,088-243-2397, cust0199@mail.example
+C0273,2024-11-21,Nonthaburi,18-24,0816398555,cust0273@mail.example
+C0889,04/04/2025,Chonburi,,0860650222,cust0889@mail.example
+C0421,2025-08-16,Chiang Mai,25-34,0846615285,cust0421@mail.example
+C0095,2025-01-02,Songkhla,25-34,0888667660,cust0095@mail.example
+C0998,2026-01-15,chiang mai,45+,0804537671,cust0998@mail.example
+C0697,2024-03-21,Bangkok,25-34,,cust0697@mail.example
+C1127,2026-02-19,Khon Kaen,18-24,0899412519,cust1127@mail.example
+C0043,2025-02-25,Bangkok,25-34,0895948173,cust0043@mail.example
+C0057,2025-08-26,Chonburi,45+,080353545,cust0057@mail.example
+C1207,2026-03-04,Chonburi,18-24,0804274978,cust1207@mail.example
+C0842,2024-08-26,Songkhla,35-44,,cust0842@mail.example
+C0133,2025-12-19,Bangkok,25-34,0866827676,cust0133@mail.example
+C9018,2026-02-04,Chiang Mai,18-24,, cust1036@mail.example
+C0868,2024-09-12,Nonthaburi,25-34,0804316672,cust0868@mail.example
+C0039,2025-09-15,Songkhla,35-44,0817570655,cust0039@mail.example
+C0307,2025-06-30,Chiang Mai,45+,0802848930,cust0307@mail.example
+C1062,2026-02-02,Bangkok,35-44,0835313310,cust1062@mail.example
+C0594,2024-03-05,Chonburi,25-34,,cust0594@mail.example
+C0802,2024-07-31,bangkok,18-24,0832997060,cust0802@mail.example
+C0271,2025-04-23,Nonthaburi,18-24,0828380338,cust0271@mail.example
+C0409,2025-12-22,Songkhla,35-44,0820189781,cust0409@mail.example
+C0888,2025-05-06,Bangkok,25-34,0833827585,cust0888@mail.example
+C1251,2026-03-04,Bangkok,25-34,0823290283,cust1251@mail.example
+C0167,2025-08-23,Chonburi,18-24,0815263392,cust0167@mail.example
+C0733,2024-11-11,Songkhla,18-24,0881601482,cust0733@mail.example
+C0072,05/02/2024,Khon Kaen,25-34,0819101728,cust0072@mail.example
+C0572,2025-04-07,Bangkok,18-24,0850530502,cust0572@mail.example
+C1329,2026-02-13,Bangkok,25-34,0828846205,cust1329@mail.example
+C1000,2026-01-24,Khon Kaen,45+,,cust1000@mail.example
+C1014,2026-01-16,Bangkok,45+,0818320467,cust1014@mail.example
+C0610,2024-08-13,Khon Kaen,18-24,0894674388,cust0610@mail.example
+C1150,2026-02-09,Bangkok,35-44,0873070807,cust1150@mail.example
+C1337,2026-02-11,Songkhla,35-44,0847285061,cust1337@mail.example
+C0811,2025-12-23,Nonthaburi,18-24,0895008581,cust0811@mail.example
+C0621,2024-04-19,Bangkok,45+,0855417472,cust0621@mail.example
+C0563,2025-09-25,Bangkok ,35-44,0805227448,cust0563@mail.example
+C0317,2025-08-08,Chonburi,45+,0885607408,cust0317@mail.example
+C0878,2025-11-09,Chiang Mai,18-24,0886227129,cust0878@mail.example
+C1217,2026-03-01,Chonburi,45+,0817046386,cust1217@mail.example
+C1277,2026-03-11,Bangkok,18-24,0890393465,cust1277@mail.example
+C0573,2025-08-22,Bangkok,25-34,0875706991,cust0573@mail.example
+C0587,2024-08-06,Bangkok,35-44,0888996841,cust0587@mail.example
+C0954,2026-01-05,Bangkok,,0851083438,cust0954@mail.example
+C1096,2026-02-09,Chonburi,35-44,0865134514,cust1096@mail.example
+C1359,2026-01-10,Bangkok,25-34,0862800543,cust1359@mail.example
+C9029,2024-01-24,Bangkok,25-34,080-931-2837,CUST0315@MAIL.EXAMPLE
+C0862,2025-05-30,Chiang Mai,45+,0810828345,cust0862@mail.example
+C0062,2025-06-15,Bangkok,18-24,0844592256,cust0062@mail.example
+C0927,2026-01-24,Chonburi,35-44,0814705510,cust0927@mail.example
+C9039,2026-03-01,Chonburi,45+,087-558-0415,CUST1259@MAIL.EXAMPLE
+C0904,2026-01-16,Nonthaburi,18-24,0882053308,cust0904@mail.example
+C0245,2025-11-08,chiang mai,45+,0856031538,cust0245@mail.example
+C0026,2025-10-17,Nonthaburi,35-44,0864150975,cust0026@mail.example
+C0223,2025-01-21,Chonburi,25-34,,cust0223@mail.example
+C0940,2026-01-11,bangkok,35-44,0886911223,cust0940@mail.example
+C0106,2025-02-24,Chonburi,25-34,0864822851,cust0106@mail.example
+C0670,2025-08-29,Bangkok,35-44,0841016130,cust0670@mail.example
+C0510,2025-09-16,Khonkaen,25-34,0825323916,cust0510@mail.example
+C0132,2025-02-19,Bangkok,,0863290340,cust0132@mail.example
+C1253,2026-03-03,Chiang Mai,35-44,087279769,cust1253@mail.example
+C1025,2026-01-09,Khon Kaen,18-24,0877014444,cust1025@mail.example
+C0509,2024-12-30,Chonburi,18-24,0877794034,cust0509@mail.example
+C0089,2024-06-25,Chonburi,25-34,0874868691,cust0089@mail.example
+C0076,2025-04-13,Songkhla,35-44,,cust0076@mail.example
+C0037,2024-06-04,Songkhla,25-34,0869453187,cust0037@mail.example
+C1248,2026-03-02,Bangkok,25-34,0861905600,cust1248@mail.example
+C0058,2025-11-05,Chonburi,45+,0825641453,cust0058@mail.example
+C0197,2025-12-02,Bangkok,35-44,0871646024,cust0197@mail.example
+C1172,2026-03-09,Chonburi,,0822018625,cust1172@mail.example
+C0751,2025-07-11,Bangkok,,0821635090,cust0751@mail.example
+C0658,2025-08-21,Chonburi,25-34,0838399808,cust0658@mail.example
+C0478,2025-01-27,Bangkok,18-24,0852902956,cust0478@mail.example
+C0087,2025-04-10,Bangkok,18-24,0838089232,cust0087@mail.example
+C0335,2025-04-14,Songkhla,18-24,0887528035,cust0335@mail.example
+C1132,2026-02-01,Chiang Mai,25-34,0859225369,cust1132@mail.example
+C1125,2026-02-15,nonthaburi,25-34,0801870471,cust1125@mail.example
+C0976,2026-01-06,Nonthaburi,35-44,0890998389,cust0976@mail.example
+C1099,2026-02-13,Bangkok,18-24,0869782510,cust1099@mail.example
+C1104,2026-02-21,Chonburi,35-44,0846629337,cust1104@mail.example
+C0539,2024-03-17,Chiang Mai,25-34,0845279243,cust0539@mail.example
+C0685,2024-07-02,Nonthaburi,25-34,0808689183,cust0685@mail.example
+C0419,2024-06-27,Chonburi,45+,0849744538,cust0419@mail.example
+C0846,2025-09-08,Bangkok,25-34,0820416416,cust0846@mail.example
+C1325,2026-01-10,Nonthaburi,25-34,0818300724,cust1325@mail.example
+C0881,2024-09-04,Chiang Mai,18-24,0895709976,cust0881@mail.example
+C0574,2024-02-13,Bangkok ,,0872670934,cust0574@mail.example
+C1201,2026-03-07,Khon Kaen,25-34,0877905226,cust1201@mail.example
+C0333,2025-09-12,Bangkok,35-44,0884930454,cust0333@mail.example
+C0737,2024-04-20,Bangkok,25-34,0876539098,cust0737@mail.example
+C1215,2026-03-01,Bangkok,25-34,0834537972,cust1215@mail.example
+C1165,2026-03-15,Chiang Mai,35-44,0801834974,cust1165@mail.example
+C1306,2026-01-21,Khon Kaen,18-24,0808333534,cust1306@mail.example
+C1145,2026-02-16,Songkhla,18-24,0849407581,cust1145@mail.example
+C1112,2026-02-10,Khon Kaen,18-24,0842172612,cust1112@mail.example
+C0009,2025-11-02,Bangkok,25-34,0852390052,cust0009@mail.example
+C0826,2025-11-13,Bangkok,35-44,0858203625,cust0826@mail.example
+C1218,2026-03-01,Bangkok,35-44,0891790280,cust1218@mail.example
+C9007,2026-01-05,Chiang Mai,25-34,085-376-3559,CUST0956@MAIL.EXAMPLE
+C0899,2024-02-09,Bangkok,,083263204,cust0899@mail.example
+C1071,2026-02-14,Bangkok,18-24,0843905939,cust1071@mail.example
+C0075,2024-02-03,Chonburi,35-44,0868226835,cust0075@mail.example
+C9003,2024-11-24,Khon Kaen,35-44,081-433-2507,CUST0617@MAIL.EXAMPLE
+C0523,2025-07-06,Khon Kaen,35-44,0835156971,cust0523@mail.example
+C0336,2024-11-01,Khonkaen,35-44,0824609473,cust0336@mail.example
+C0570,2024-12-24,Bangkok,45+,0899767122,cust0570@mail.example
+C0089,2024-06-25,Chonburi,25-34,0874868691,cust0089@mail.example
+C0657,2024-12-03,Khon Kaen,35-44,0878586775,cust0657@mail.example
+C0218,2025-09-14,Chiang Mai,18-24,0888364753,cust0218@mail.example
+C1274,2026-03-16,Chiang Mai,45+,0869001899,cust1274@mail.example
+C0174,2024-04-18,Bangkok,18-24,0802187843,cust0174@mail.example
+C1074,2026-02-21,Khon Kaen,25-34,0883977248,cust1074@mail.example
+C0931,2026-01-03,Chiang Mai,45+,0880776269,cust0931@mail.example
+C0320,2025-05-02,Bangkok,45+,0875976969,cust0320@mail.example
+C1234,2026-03-10,Chonburi,35-44,0804985421,cust1234@mail.example
+C0713,2024-11-26,Khon Kaen,35-44,0800784469,cust0713@mail.example
+C0267,2025-10-30,Nonthaburi,18-24,0860155453,cust0267@mail.example
+C0007,2024-12-15,Khon Kaen,18-24,0882604853,cust0007@mail.example
+C0139,2025-07-25,Bangkok,25-34,0849696301,cust0139@mail.example
+C0164,2025-04-19,Bangkok,35-44,0816450425,cust0164@mail.example
+C1166,2569-03-15,Bangkok,25-34,0814657676,cust1166@mail.example
+C0595,2024-10-05,Bangkok,25-34,0800332450,cust0595@mail.example
+C1250,2026-03-01,Chonburi,25-34,0812786431,cust1250@mail.example
+C1034,2026-02-21,Chonburi,35-44,0877705453,cust1034@mail.example
+C1349,2026-03-09,Khon Kaen,25-34,,cust1349@mail.example
+C0524,2025-02-01,Chiang Mai,25-34,0880359384,cust0524@mail.example
+C1194,2026-03-16,Bangkok,18-24,0802590563,cust1194@mail.example
+C1117,2026-02-02,Bangkok,35-44,0840267701,cust1117@mail.example
+C0579,2024-01-26,Khon Kaen,18-24,0863442111,cust0579@mail.example
+C0684,2025-05-11,Nonthaburi,25-34,0830379326,cust0684@mail.example
+C0020,2024-03-06,nonthaburi,25-34,0831839360,cust0020@mail.example
+C0619,2024-06-04,Bangkok,25-34,0891568105,cust0619@mail.example
+C0681,2025-10-12,Bangkok,18-24,0889482797,cust0681@mail.example
+C0692,2024-06-04,Nonthaburi,25-34,0808110700,cust0692@mail.example
+C0863,2024-08-31,Chiang Mai,25-34,0847233445,cust0863@mail.example
+C0138,11/01/2025,Khon Kaen,35-44,0801740802,cust0138@mail.example
+C0558,31/10/2024,Nonthaburi,25-34,,cust0558@mail.example
+C1160,2026-02-13,BKK,35-44,0848429845,cust1160@mail.example
+C0983,2026-01-02,Nonthaburi,35-44,0813838752,cust0983@mail.example
+C0830,2024-06-26,Khon Kaen,45+,0889800276,cust0830@mail.example
+C1122,2026-02-01,Chonburi,35-44,0804175659,cust1122@mail.example
+C0369,2025-01-04,Bangkok,25-34,0849192709,cust0369@mail.example
+C1334,2026-02-13,Chonburi,35-44,0850783287,cust1334@mail.example
+C1212,2026-03-06,Bangkok,,0872153966,cust1212@mail.example
+C0328,2025-08-04,Bangkok,25-34,0822845857,cust0328@mail.example
+C0318,2024-03-05,Nonthaburi,,0819373494,cust0318@mail.example
+C1080,2026-02-19,Bangkok,35-44,0871581990,cust1080@mail.example
+C1048,2026-02-07,Songkhla,25-34,0878419713,cust1048@mail.example
+C0529,2024-03-04,Chiangmai,35-44,0803879619,cust0529@mail.example
+C0527,2025-02-25,Chonburi,45+,0830965747,cust0527@mail.example
+C0088,2025-06-22,Chiang Mai,18-24,0883597478,cust0088@mail.example
+C0480,2024-04-18,Chiang Mai,18-24,0825425556,cust0480@mail.example
+C0339,2024-01-04,Songkhla,25-34,0863020423,cust0339@mail.example
+C1016,2026-01-01,Chiang Mai,25-34,,cust1016@mail.example
+C0149,2025-01-14,Khon Kaen,,0868970990,cust0149@mail.example
+C1147,2026-02-22,Bangkok,35-44,0837084263,cust1147@mail.example
+C1308,2026-02-14,Bangkok,25-34,,cust1308@mail.example
+C0029,2025-09-13,Khonkaen,18-24,0816907556,cust0029@mail.example
+C0247,2025-03-10,Chiang Mai,45+,0854956276,cust0247@mail.example
+C0366,2024-12-09,Bangkok,45+,0840273697,cust0366@mail.example
+C0678,2024-11-10,Bangkok,25-34,0865090347,cust0678@mail.example
+C1068,2026-02-07,Bangkok,25-34,0897520085,cust1068@mail.example
+C0199,2024-02-16,Bangkok,,0882432397,cust0199@mail.example
+C0906,24/01/2026,Chonburi,45+,0847907344,cust0906@mail.example
+C0821,2025-01-23,Chiang Mai,25-34,0800585803,cust0821@mail.example
+C0405,2025-01-03,Khon Kaen,35-44,0849800990,cust0405@mail.example
+C0708,2025-09-27,Bangkok,45+,0867676558,cust0708@mail.example
+C0484,2025-02-07,Chiang Mai,35-44,0868983683,cust0484@mail.example
+C0159,2025-01-22,bangkok,18-24,0867240829,cust0159@mail.example
+C0316,2024-06-24,Khon Kaen,45+,0835460293,cust0316@mail.example
+C0257,2025-07-23,Chiang Mai,18-24,0861638573,cust0257@mail.example
+C0008,2024-12-29,Bangkok,25-34,0814451116,cust0008@mail.example
+C1128,2026-02-09,Bangkok,18-24,0871396972,cust1128@mail.example
+C0385,2025-12-12,Nonthaburi,35-44,0811530890,cust0385@mail.example
+C0178,2024-09-19,Khon Kaen,25-34,0803160668,cust0178@mail.example
+C0673,2024-11-10,Khon Kaen,25-34,0892992236,cust0673@mail.example
+C0315,2024-01-24,Bangkok,25-34,0809312837,cust0315@mail.example
+C0358,2024-11-24,Songkhla,18-24,0884709003,cust0358@mail.example
+C0299,2025-09-23,Bangkok,35-44,0841235973,cust0299@mail.example
+C0456,2025-04-08,Bangkok,35-44,0819030003,cust0456@mail.example
+C0544,2025-03-17,Khon Kaen,18-24,0826116359,cust0544@mail.example
+C1006,2026-01-09,Khonkaen,35-44,0885273549,cust1006@mail.example
+C0753,2024-05-08,Chonburi,25-34,0854594865,cust0753@mail.example
+C0528,2025-04-10,Chonburi,18-24,0843847772,cust0528@mail.example
+C0711,2024-12-24,Chiang Mai,25-34,0869896681,cust0711@mail.example
+C0160,2024-07-08,Bangkok,35-44,0879029502,cust0160@mail.example
+C0829,2024-07-14,Bangkok,18-24,0806783540,cust0829@mail.example
+C0361,2025-11-20,Nonthaburi,18-24,0894724148,cust0361@mail.example
+C1247,2026-03-01,Bangkok,25-34,0862703192,cust1247@mail.example
+C0203,2024-07-10,Chiang Mai,45+,0828561725,cust0203@mail.example
+C0810,2024-12-28,Chonburi,45+,0889631334,cust0810@mail.example
+C0693,2025-06-28,Bangkok,25-34,0895310659,cust0693@mail.example
+C0113,2025-11-18,Chonburi,35-44,0828426016,cust0113@mail.example
+C0796,2025-07-25,Nonthaburi,45+,0802700654,cust0796@mail.example
+C0308,2025-01-12,Bangkok,25-34,0847122605,cust0308@mail.example
+C0752,2024-06-27,Bangkok,25-34,0892125643,cust0752@mail.example
+C0423,2024-01-22,Bangkok,45+,0814267923,cust0423@mail.example
+C0749,2025-08-25,Bangkok,25-34,0823046432,cust0749@mail.example
+C1051,2026-02-02,Bangkok,35-44,0865739456,cust1051@mail.example
+C0841,2025-07-09,Songkhla,45+,0863709838,cust0841@mail.example
+C0460,2025-11-18,Nonthaburi,18-24,0895846944,cust0460@mail.example
+C0869,2025-01-27,Bangkok,25-34,0852458684,cust0869@mail.example
+C1225,2026-03-03,Bangkok,18-24,0867293394,cust1225@mail.example
+C0729,2025-07-14,Nonthaburi,18-24,0849487451,cust0729@mail.example
+C0817,2024-07-22,Bangkok,,0834994746,cust0817@mail.example
+C0450,2024-03-21,Songkhla,45+,089545146,cust0450@mail.example
+C0680,2025-10-26,Bangkok,45+,0821752790,cust0680@mail.example
+C0982,2026-01-04,BKK,,0863932886,cust0982@mail.example
+C0081,2025-02-06,Chonburi,35-44,0834065458,cust0081@mail.example
+C1237,2026-03-10,Chiang Mai,25-34,0811108885,cust1237@mail.example
+C0875,2025-07-28,Bangkok,45+,0884468093,cust0875@mail.example
+C0216,2024-06-13,Songkhla,45+,0831342397,cust0216@mail.example
+C1297,2026-01-16,Bangkok,35-44,0810560907,cust1297@mail.example
+C0031,2025-10-01,Nonthaburi,35-44,0811156596,cust0031@mail.example
+C0243,2024-10-05,Chonburi,25-34,0898949333,cust0243@mail.example
+C0872,2024-10-18,Nonthaburi,25-34,,cust0872@mail.example
+C0642,2024-10-18,BKK,45+,0866456141,cust0642@mail.example
+C0210,2025-03-04,Bangkok,45+,,cust0210@mail.example
+C0741,2024-05-05,Khonkaen,35-44,0810624417,cust0741@mail.example
+C0436,2024-09-11,Bangkok,35-44,0897641073,cust0436@mail.example
+C0964,2026-01-03,Bangkok,25-34,0804372988,cust0964@mail.example
+C1327,2026-03-07,Bangkok,25-34,0868023045,cust1327@mail.example
+C1039,2026-02-08,Bangkok,18-24,0848889097,cust1039@mail.example
+C1292,2026-03-01,Songkhla,45+,,cust1292@mail.example
+C0689,2024-10-11,Khon Kaen,18-24,0844342303,cust0689@mail.example
+C0552,2025-12-17,Chonburi,25-34,0879608511,cust0552@mail.example
+C0545,2025-03-18,Songkhla,25-34,0831914050,cust0545@mail.example
+C0944,2026-01-03,Chiang Mai,35-44,,cust0944@mail.example
+C1365,2026-03-13,nonthaburi,35-44,0899032480,cust1365@mail.example
+C0928,2026-01-02,Bangkok,18-24,0892870462,cust0928@mail.example
+C0404,2024-02-10,Chonburi,45+,0808892354,cust0404@mail.example
+C9035,2025-08-14,Chonburi,25-34,081-264-0599,CUST0135@MAIL.EXAMPLE
+C0363,2024-04-13,Bangkok,25-34,0888338571,cust0363@mail.example
+C0272,2025-11-17,Bangkok,45+,0863701673,cust0272@mail.example
+C0467,2024-12-24,Bangkok,18-24,0815484442,cust0467@mail.example
+C1263,2026-03-03,Nonthaburi,35-44,0854942024,cust1263@mail.example
+C1360,2026-01-26,Chiang Mai,18-24,0882618001,cust1360@mail.example
+C0278,2024-12-11,Bangkok,25-34,0841560981,cust0278@mail.example
+C1261,2026-03-13,Bangkok,25-34,0806326836,cust1261@mail.example
+C1345,2026-02-01,Chonburi,35-44,0885871653,cust1345@mail.example
+C1270,2026-03-09,Khon Kaen,18-24,0850556366,cust1270@mail.example
+C1121,2026-02-12,Nonthaburi,,0852978205,cust1121@mail.example
+C1091,01/02/2026,Bangkok,25-34,0866299295,cust1091@mail.example
+C0443,2025-02-28,Bangkok,,0875354689,cust0443@mail.example
+C0300,2025-02-11,Khon Kaen,25-34,0826578319,cust0300@mail.example
+C1082,2026-02-03,Nonthaburi,,0877842620,cust1082@mail.example
+C0376,2025-05-25,Chiang Mai,18-24,0825413832,cust0376@mail.example
+C0907,2026-01-06,Bangkok,25-34,0883545550,cust0907@mail.example
+C1146,2569-02-02,Chiang Mai,25-34,0881213398,cust1146@mail.example
+C0831,2025-07-03,Bangkok,25-34,0871296498,cust0831@mail.example
+C0877,2025-03-26,Nonthaburi,18-24,0855962707,cust0877@mail.example
+C0473,2024-03-18,Chonburi,35-44,0857478347,cust0473@mail.example
+C1107,2026-02-06,Bangkok,35-44,0822956480,cust1107@mail.example
+C0564,2025-03-08,Nonthaburi,25-34,0897941279,cust0564@mail.example
+C1284,2026-03-18,Bangkok,35-44,0804318176,cust1284@mail.example
+C0389,2025-10-09,Bangkok,18-24,0836261805,cust0389@mail.example
+C0023,2025-02-01,Nonthaburi,25-34,0830816036,cust0023@mail.example
+C0735,2025-10-15,Songkhla,35-44,0890261784,cust0735@mail.example
+C0125,2025-04-30,Khon Kaen,35-44,0808080195,cust0125@mail.example
+C0424,2024-02-28,Bangkok,,0830972516,cust0424@mail.example
+C1271,2026-03-11,Bangkok,18-24,0803181394,cust1271@mail.example
+C1167,2026-03-02,Bangkok,45+,0858235019,cust1167@mail.example
+C0722,2025-10-31,Chonburi,18-24,0805204419,cust0722@mail.example
+C1152,2026-02-10,Bangkok,25-34,0845330745,cust1152@mail.example
+C1003,2026-01-07,Bangkok,18-24,083017196,cust1003@mail.example
+C0143,2024-06-19,Chiang Mai,25-34,0897459033,cust0143@mail.example
+C0051,2025-09-12,Chiang Mai,35-44,0844714096,cust0051@mail.example
+C1322,2026-03-25,Chonburi,25-34,083165910,cust1322@mail.example
+C1169,2026-03-10,Nonthaburi,25-34,0834665397,cust1169@mail.example
+C0624,2025-03-13,Bangkok,18-24,0877655915,cust0624@mail.example
+C1238,2026-03-08,Khon Kaen,18-24,0872714818,cust1238@mail.example
+C0082,2024-03-13,Songkhla,25-34,0807573846,cust0082@mail.example
+C0704,2024-05-15,Nonthaburi,18-24,0802795535,cust0704@mail.example
+C0483,2024-12-22,Bangkok,35-44,0811494067,cust0483@mail.example
+C0322,2024-12-02,nonthaburi,25-34,0889320022,cust0322@mail.example
+C1181,2026-03-05,Chiang Mai,45+,0850464985,cust1181@mail.example
+C0985,2026-01-09,Chonburi,25-34,0816575474,cust0985@mail.example
+C1348,2026-02-26,bangkok,25-34,0844322019,cust1348@mail.example
+C0067,2024-08-14,Bangkok,18-24,0837549975,cust0067@mail.example
+C1273,2026-03-08,Chiang Mai,45+,0873686773,cust1273@mail.example
+C1252,2026-03-05,Bangkok ,45+,0843074536,cust1252@mail.example
+C0759,2024-08-17,Khon Kaen,25-34,0829565033,cust0759@mail.example
+C0032,2025-06-28,Bangkok,25-34,0833180777,cust0032@mail.example
+C0418,2025-05-31,Khon Kaen,25-34,0863935685,cust0418@mail.example
+C0633,2025-01-06,Khon Kaen,25-34,0834278422,cust0633@mail.example
+C1018,2026-01-15,Chonburi,35-44,0819389749,cust1018@mail.example
+C0065,2024-06-03,Bangkok,35-44,0860454050,cust0065@mail.example
+C0140,2025-07-01,Bangkok,25-34,0859297858,cust0140@mail.example
+C1141,2026-02-15,Nonthaburi,,0844083988,cust1141@mail.example
+C1313,2026-03-05,Chonburi,18-24,0839057740,cust1313@mail.example
+C0492,2024-01-07,Khon Kaen,45+,0881864289,cust0492@mail.example
+C1157,2026-02-06,Bangkok,18-24,0812323817,cust1157@mail.example
+C1003,2026-01-07,Bangkok,18-24,083017196,cust1003@mail.example
+C0533,2025-07-16,nonthaburi,35-44,0803578030,cust0533@mail.example
+C0066,2025-06-13,Khon Kaen,,0898468407,cust0066@mail.example
+C1193,2026-03-24,Nonthaburi,18-24,0844078445,cust1193@mail.example
+C0807,2025-06-16,Bangkok,18-24,0863040507,cust0807@mail.example
+C1188,2026-03-05,Songkhla,35-44,0856640258,cust1188@mail.example
+C0297,2025-04-28,Songkhla,18-24,0819921103,cust0297@mail.example
+C0592,2025-12-06,Khon Kaen,25-34,0813317839,cust0592@mail.example
+C0420,2024-10-29,Nonthaburi,35-44,0865273368,cust0420@mail.example
+C0768,2025-06-03,Songkhla,25-34,0845783280,cust0768@mail.example
+C0439,2025-10-24,Bangkok,25-34,0877130590,cust0439@mail.example
+C0262,2025-12-03,Chonburi,25-34,0824656359,cust0262@mail.example
+C0725,2025-03-16,Khon Kaen,35-44,083348519,cust0725@mail.example
+C1227,2026-03-22,Songkhla,,0841925370,cust1227@mail.example
+C0282,2025-12-17,Bangkok,18-24,0815853845,cust0282@mail.example
+C0627,2025-11-27,Chiang Mai,25-34,0838579245,cust0627@mail.example
+C0902,2026-01-03,Songkhla,25-34,0815657826,cust0902@mail.example
+C0963,2026-01-03,Chiang Mai,,0882692232,cust0963@mail.example
+C1251,2026-03-04,Bangkok,25-34,0823290283,cust1251@mail.example
+C0189,2025-06-21,nonthaburi,18-24,,cust0189@mail.example
+C1139,2026-02-27,Chiang Mai,18-24,0886100740,cust1139@mail.example
+C0252,2024-04-02,Nonthaburi,25-34,0872698416,cust0252@mail.example
+C0584,2025-04-08,Chiang Mai,35-44,0871921698,cust0584@mail.example
+C0929,2026-01-05,Songkhla,25-34,0803581474,cust0929@mail.example
+C0996,2026-01-06,Bangkok ,25-34,0847125981,cust0996@mail.example
+C0858,28/07/2024,Chonburi,18-24,0894543389,cust0858@mail.example
+C0515,2025-04-30,Nonthaburi,35-44,0824339135,cust0515@mail.example
+C1143,2026-02-10,Bangkok,45+,0826705907,cust1143@mail.example
+C1341,2026-02-20,Bangkok,25-34,0884517695,cust1341@mail.example
+C0707,2025-10-09,Chonburi,,0869540834,cust0707@mail.example
+C0488,2025-10-16,Songkhla,25-34,,cust0488@mail.example
+C0664,2025-10-22,Chonburi,25-34,0896039174,cust0664@mail.example
+C0274,2024-01-21,Nonthaburi,25-34,0879832276,cust0274@mail.example
+C0686,2025-03-28,Bangkok,35-44,0858047102,cust0686@mail.example
+C9031,2025-08-04,Khon Kaen,35-44,082-221-2876,CUST0050@MAIL.EXAMPLE
+C0955,2026-01-03,Nonthaburi,25-34,0828711412,cust0955@mail.example
+C1276,2026-03-06,Khon Kaen,35-44,0823601349,cust1276@mail.example
+C0449,2024-12-10,Songkhla,18-24,0808323313,cust0449@mail.example
+C0412,2024-07-17,Bangkok,,0898203592,cust0412@mail.example
+C0459,2025-01-19,Bangkok,18-24,0891413358,cust0459@mail.example
+C0377,2025-08-28,Bangkok,18-24,0800544963,cust0377@mail.example
+C1236,2026-03-01,Chonburi,25-34,0817934222,cust1236@mail.example
+C0668,2025-03-26,Khonkaen,45+,0820994128,cust0668@mail.example
+C1173,2026-03-03,Chonburi,25-34,0854232182,cust1173@mail.example
+C0150,2024-12-27,Bangkok,35-44,0890889124,cust0150@mail.example
+C0977,2026-01-11,Chonburi,18-24,0899498453,cust0977@mail.example
+C0984,2026-01-09,Chiang Mai,25-34,0878927480,cust0984@mail.example
+C0734,2024-04-30,Bangkok,,0835987755,cust0734@mail.example
+C0219,2024-05-22,chiang mai,18-24,0894884451,cust0219@mail.example
+C0240,2024-08-17,Nonthaburi,18-24,0848117961,cust0240@mail.example
+C1027,2026-01-07,Chonburi,25-34,0859500007,cust1027@mail.example
+C0726,2025-06-24,chiang mai,35-44,0865567019,cust0726@mail.example
+C0193,2024-07-06,Chiang Mai,25-34,0824669955,cust0193@mail.example
+C0979,02/01/2026,Bangkok,18-24,0815011224,cust0979@mail.example
+C0192,2025-05-04,Songkhla,25-34,,cust0192@mail.example
+C1021,2026-01-01,Chonburi,18-24,0870998946,cust1021@mail.example
+C1116,2026-02-01,Nonthaburi,25-34,0885122275,cust1116@mail.example
+C0857,2025-04-30,Nonthaburi,35-44,0879606505,cust0857@mail.example
+C0645,2024-12-26,Nonthaburi,18-24,0889820760,cust0645@mail.example
+C1105,2026-02-01,Chiang Mai,18-24,0886362759,cust1105@mail.example
+C0852,2024-03-01,Bangkok,18-24,0896721832,cust0852@mail.example
+C9010,2026-01-20,Bangkok,25-34,086-049-7799, cust1008@mail.example
+C0017,2025-01-04,Nonthaburi,18-24,0822090595,cust0017@mail.example
+C1017,2026-01-08,Chonburi,25-34,0896667254,cust1017@mail.example
+C1142,2026-02-02,Chiang Mai,18-24,0856372544,cust1142@mail.example
+C0583,2024-10-08,Chiangmai,25-34,0829004246,cust0583@mail.example
+C1346,2026-03-23,Chonburi,18-24,,cust1346@mail.example
+C1012,2026-01-15,Chiang Mai,25-34,0822627821,cust1012@mail.example
+C0628,2025-11-18,Bangkok,25-34,0885970675,cust0628@mail.example
+C1316,12/02/2026,Songkhla,,0882758347,cust1316@mail.example
+C0324,2025-07-30,nonthaburi,25-34,0839597165,cust0324@mail.example
+C0825,2024-05-25,Chiang Mai,25-34,0801933623,cust0825@mail.example
+C1158,2026-02-01,Chiang Mai,25-34,0817807336,cust1158@mail.example
+C0632,2025-06-27,Khon Kaen,25-34,0870789951,cust0632@mail.example
+C1115,2026-02-08,Khon Kaen,25-34,0897104139,cust1115@mail.example
+C0779,2025-03-27,Chiangmai,,0814043739,cust0779@mail.example
+C0935,2026-01-04,Chonburi,25-34,0863783480,cust0935@mail.example
+C0438,2025-09-01,Chonburi,25-34,0874171769,cust0438@mail.example
+C0120,2024-04-29,Nonthaburi,18-24,0886947482,cust0120@mail.example
+C1103,2026-02-01,Chonburi,,0821966667,cust1103@mail.example
+C0791,2025-01-04,Bangkok,18-24,0806556491,cust0791@mail.example
+C0342,2024-10-17,Bangkok,18-24,,cust0342@mail.example
+C0816,2024-01-09,Bangkok,25-34,0859220153,cust0816@mail.example
+C0003,2024-04-18,Bangkok,25-34,0893203062,cust0003@mail.example
+C0230,2024-03-06,BKK,,0813373112,cust0230@mail.example
+C1009,2026-01-12,Khon Kaen,25-34,0872775557,cust1009@mail.example
+C9001,2025-09-23,Bangkok,25-34,088-139-1740,CUST0045@MAIL.EXAMPLE
+C0077,2024-09-04,Songkhla,18-24,0873234505,cust0077@mail.example
+C1310,2026-02-09,BKK,18-24,0808009101,cust1310@mail.example
+C1144,2026-02-17,Songkhla,45+,0896166081,cust1144@mail.example
+C0372,2025-09-19,Nonthaburi,25-34,0839588649,cust0372@mail.example
+C0181,2025-10-14,Chonburi,,0868164547,cust0181@mail.example
+C1022,2026-01-10,Bangkok,25-34,0843051432,cust1022@mail.example
+C0578,2025-06-20,Chonburi,35-44,0837130995,cust0578@mail.example
+C1179,2026-03-03,Khon Kaen,,0831261238,cust1179@mail.example
+C1040,2026-02-02,Nonthaburi,25-34,0853840160,cust1040@mail.example
+C1055,2026-02-19,Nonthaburi,25-34,0814923121,cust1055@mail.example
+C1219,2026-03-12,nonthaburi,25-34,0826693134,cust1219@mail.example
+C1295,2026-03-10,Bangkok,25-34,0853161924,cust1295@mail.example
+C0921,2026-01-01,Khon Kaen,45+,0845563246,cust0921@mail.example
+C0590,2025-08-06,Songkhla,18-24,0887410117,cust0590@mail.example
+C1063,2026-02-19,Khon Kaen,25-34,0839303419,cust1063@mail.example
+C0786,2024-11-19,Songkhla,45+,0862061575,cust0786@mail.example
+C1087,2026-02-10,Nonthaburi,25-34,0808459465,cust1087@mail.example
+C0312,22/03/2025,Chiangmai,35-44,0861011558,cust0312@mail.example
+C1136,2026-02-03,Bangkok,25-34,0840556709,cust1136@mail.example
+C0302,2025-07-31,Bangkok,18-24,0805935785,cust0302@mail.example
+C0723,2024-12-07,Nonthaburi,25-34,0804910629,cust0723@mail.example
+C0690,2024-03-29,Chiangmai,25-34,0866144984,cust0690@mail.example
+C0813,2025-06-03,Chiang Mai,18-24,086554489,cust0813@mail.example
+C0038,2025-03-05,Songkhla,45+,0880960527,cust0038@mail.example
+C0354,2024-11-18,Chonburi,25-34,0868108416,cust0354@mail.example
+C1302,2026-03-01,Chiang Mai,18-24,0888174587,cust1302@mail.example
+C0715,2024-05-25,Chonburi,18-24,0801314813,cust0715@mail.example
+C0237,2024-05-18,Bangkok,25-34,0810559411,cust0237@mail.example
+C1182,2026-03-13,Chiang Mai,25-34,0814121880,cust1182@mail.example
+C0730,2024-11-30,Songkhla,18-24,0832097790,cust0730@mail.example
+C1168,2026-03-05,Bangkok,35-44,0831503811,cust1168@mail.example
+C0893,2025-08-20,nonthaburi,,0868124702,cust0893@mail.example
+C0500,2024-03-14,Nonthaburi,45+,0857614468,cust0500@mail.example
+C1170,2026-03-03,Nonthaburi,35-44,0810468880,cust1170@mail.example
+C0554,2024-07-12,Nonthaburi,35-44,0861655366,cust0554@mail.example
+C0056,2025-04-17,Chiang Mai,25-34,0880497921,cust0056@mail.example
+C0303,2024-07-02,Bangkok,35-44,0882536709,cust0303@mail.example
+C0795,2024-01-18,Bangkok,18-24,0883452773,cust0795@mail.example
+C0287,2567-05-31,Nonthaburi,18-24,0899967944,cust0287@mail.example
+C1081,2026-02-04,Bangkok ,35-44,0870447543,cust1081@mail.example
+C0220,2024-01-17,Bangkok,18-24,0880211278,cust0220@mail.example
+C0908,2026-01-07,Bangkok,25-34,0871528825,cust0908@mail.example
+C0388,2024-04-15,Khonkaen,18-24,0880396381,cust0388@mail.example
+C0305,2025-03-17,Songkhla,,0879458656,cust0305@mail.example
+C0391,2025-01-17,Songkhla,25-34,0859188204,cust0391@mail.example
+C0922,2026-01-01,Khon Kaen,,0838315141,cust0922@mail.example
+C0353,2024-01-15,Nonthaburi,,0883704901,cust0353@mail.example
+C0194,2025-11-29,Chonburi,,0821617763,cust0194@mail.example
+C0236,2024-10-18,Bangkok ,35-44,0866570317,cust0236@mail.example
+C1203,2026-03-02,BKK,35-44,0888371618,cust1203@mail.example
+C0695,2024-04-18,Chiang Mai,25-34,0833124020,cust0695@mail.example
+C0481,2025-07-18,Bangkok,45+,0880568536,cust0481@mail.example
+C0568,2025-04-17,Nonthaburi,18-24,0810899584,cust0568@mail.example
+C0117,2024-09-20,Chiang Mai,45+,0821439454,cust0117@mail.example
+C1126,2026-02-13,Bangkok,18-24,,cust1126@mail.example
+C0654,2025-08-22,Chiang Mai,25-34,0813635333,cust0654@mail.example
+C1187,2026-03-11,Chonburi,35-44,0802527347,cust1187@mail.example
+C1314,15/02/2026,Bangkok,18-24,0896642825,cust1314@mail.example
+C0758,2025-09-18,Bangkok,18-24,0819037014,cust0758@mail.example
+C0445,2025-04-10,Bangkok,45+,0857266469,cust0445@mail.example
+C1106,2026-02-05,Bangkok ,25-34,0877815716,cust1106@mail.example
+C0121,2025-06-28,Khon Kaen,18-24,0825111537,cust0121@mail.example
+C1089,2026-02-09,Songkhla,25-34,0865541400,cust1089@mail.example
+C1216,2569-03-11,Nonthaburi,45+,0859396234,cust1216@mail.example
+C1065,2026-02-09,Bangkok,25-34,0873609321,cust1065@mail.example
+C0063,2024-03-18,Bangkok,45+,0868141895,cust0063@mail.example
+C0744,2024-09-21,Chiang Mai,18-24,0890064752,cust0744@mail.example
+C0946,2026-01-06,Bangkok,18-24,0858885329,cust0946@mail.example
+C0454,2024-01-28,Chiang Mai,45+,0864079752,cust0454@mail.example
+C0516,2024-04-18,Khon Kaen,25-34,0863702331,cust0516@mail.example
+C0571,2024-12-11,Bangkok,18-24,0803826493,cust0571@mail.example
+C0224,2025-01-13,Chonburi,18-24,0853840943,cust0224@mail.example
+C1045,2026-02-15,Chiang Mai,45+,0814848909,cust1045@mail.example
+C0614,2025-10-01,Chonburi,45+,0881863605,cust0614@mail.example
+C0844,2024-05-18,Khonkaen,25-34,0861499117,cust0844@mail.example
+C0222,2024-01-24,BKK,18-24,0837263411,cust0222@mail.example
+C1209,2026-03-20,Chonburi,45+,0894048791,cust1209@mail.example
+C0517,2024-03-22,bangkok,,0808336087,cust0517@mail.example
+C0466,2567-05-28,Khon Kaen,35-44,0892655155,cust0466@mail.example
+C0053,2025-06-30,Nonthaburi,45+,0808118366,cust0053@mail.example
+C1299,2026-01-03,Khon Kaen,18-24,0840136112,cust1299@mail.example
+C0486,2025-10-06,Bangkok,35-44,0882095287,cust0486@mail.example
+C0876,2024-10-07,Bangkok,35-44,0855915030,cust0876@mail.example
+C9032,2026-03-05,Bangkok,45+,084-307-4536, cust1252@mail.example
+C0819,2025-08-08,Khon Kaen,45+,0895557258,cust0819@mail.example
+C0387,2025-03-25,Bangkok,18-24,0808871555,cust0387@mail.example
+C0156,2025-05-07,Khonkaen,25-34,0873326334,cust0156@mail.example
+C1352,2026-01-21,bangkok,25-34,0816296478,cust1352@mail.example
+C0601,2024-02-26,Songkhla,18-24,0837824066,cust0601@mail.example
+C1131,2026-02-13,Bangkok,35-44,0870555958,cust1131@mail.example
+C0249,2025-06-26,chiang mai,35-44,0800364226,cust0249@mail.example
+C0762,2024-12-27,Bangkok ,25-34,0864637970,cust0762@mail.example
+C0871,2025-07-04,Khon Kaen,25-34,0892624481,cust0871@mail.example
+C0856,2025-11-20,Nonthaburi,35-44,0844554331,cust0856@mail.example
+C1043,2026-02-03,Bangkok,45+,0835537246,cust1043@mail.example
+C0442,2025-04-12,Songkhla,18-24,0875470518,cust0442@mail.example
+C1288,2026-03-01,Bangkok,35-44,0807198970,cust1288@mail.example
+C1303,2026-03-22,Chonburi,25-34,0885931660,cust1303@mail.example
+C0543,2025-05-13,Khon Kaen,18-24,,cust0543@mail.example
+C0794,2025-06-13,Bangkok,35-44,0879099570,cust0794@mail.example
+C0952,2026-01-04,Bangkok,,0899046426,cust0952@mail.example
+C0702,2024-02-27,Khon Kaen,45+,0870061851,cust0702@mail.example
+C0118,2025-06-21,Bangkok,35-44,0895877358,cust0118@mail.example
+C1035,2026-02-11,Chonburi,18-24,0859473867,cust1035@mail.example
+C0629,2024-06-20,Songkhla,25-34,0802753875,cust0629@mail.example
+C1023,2026-01-08,Bangkok,45+,0801232353,cust1023@mail.example
+C0207,2025-05-30,Songkhla,18-24,0812889857,cust0207@mail.example
+C0292,2024-09-02,Chiang Mai,25-34,0864128849,cust0292@mail.example
+C1330,2026-03-21,Bangkok ,25-34,0829308209,cust1330@mail.example
+C0382,2025-10-20,Chiang Mai,25-34,0827929992,cust0382@mail.example
+C0820,2025-04-15,Chonburi,25-34,0876313433,cust0820@mail.example
+C1295,2026-03-10,Bangkok,25-34,0853161924,cust1295@mail.example
+C1086,2026-02-02,Nonthaburi,18-24,,cust1086@mail.example
+C0201,2024-09-26,nonthaburi,25-34,0804859940,cust0201@mail.example
+C0597,2025-01-12,Nonthaburi,25-34,0876681422,cust0597@mail.example
+C0898,2025-05-12,Khon Kaen,25-34,0821799037,cust0898@mail.example
+C1196,2026-03-03,Bangkok,18-24,0840592353,cust1196@mail.example
+C0855,2024-02-16,Nonthaburi,18-24,0886178621,cust0855@mail.example
+C1347,2026-03-27,Bangkok,25-34,0815672526,cust1347@mail.example
+C1054,2026-02-15,Khon Kaen,18-24,0838723517,cust1054@mail.example
+C0805,2025-03-05,Chonburi,,0896305388,cust0805@mail.example
+C1078,2026-02-01,Chonburi,18-24,0894148875,cust1078@mail.example
+C0993,2026-01-25,Khonkaen,25-34,0897497833,cust0993@mail.example
+C0793,2025-07-09,Chonburi,,0892945896,cust0793@mail.example
+C0770,2024-03-05,Songkhla,18-24,0825630529,cust0770@mail.example
+C0961,2026-01-04,Bangkok,45+,0824719609,cust0961@mail.example
+C0337,2024-12-11,Nonthaburi,35-44,,cust0337@mail.example
+C0814,2024-02-09,Chiang Mai,25-34,0830102164,cust0814@mail.example
+C1133,2026-02-04,Nonthaburi,45+,0810270303,cust1133@mail.example
+C0506,2025-06-07,Bangkok,25-34,0894651762,cust0506@mail.example
+C0892,2568-11-10,Chonburi,35-44,0834073250,cust0892@mail.example
+C0349,2024-02-05,Khon Kaen,35-44,0851722775,cust0349@mail.example
+C1054,2026-02-15,Khon Kaen,18-24,0838723517,cust1054@mail.example
+C1159,2026-02-01,Songkhla,,0848089869,cust1159@mail.example
+C0812,2024-10-20,Bangkok,18-24,0836046263,cust0812@mail.example
+C0341,2025-12-08,Bangkok,18-24,0863674564,cust0341@mail.example
+C0787,20/11/2024,Chonburi,35-44,0818174856,cust0787@mail.example
+C0616,2024-07-22,Bangkok,35-44,0842075381,cust0616@mail.example
+C0155,2025-01-13,Khon Kaen,35-44,0810123016,cust0155@mail.example
+C1355,2026-03-14,Bangkok,35-44,0839673557,cust1355@mail.example
+C1281,2026-03-01,Chonburi,35-44,,cust1281@mail.example
+C0078,2025-03-30,Chonburi,35-44,0889476357,cust0078@mail.example
+C0435,2024-08-16,Nonthaburi,18-24,0879237183,cust0435@mail.example
+C0288,2025-03-19,Songkhla,45+,0800163768,cust0288@mail.example
+C0323,2024-10-12,Chiang Mai,35-44,0892245315,cust0323@mail.example
+C0687,2024-06-24,chiang mai,35-44,0894102152,cust0687@mail.example
+C1174,2026-03-24,Bangkok,25-34,0857012455,cust1174@mail.example
+C1076,2026-02-05,Chiang Mai,18-24,0874753740,cust1076@mail.example
+C0914,2026-01-19,Nonthaburi,25-34,0806459095,cust0914@mail.example
+C1290,2026-03-11,Songkhla,,089042870,cust1290@mail.example
+C1119,2026-02-05,Chiang Mai,45+,0832325920,cust1119@mail.example
+C0083,2024-09-26,Songkhla,25-34,0890586614,cust0083@mail.example
+C0513,2025-11-04,Chiang Mai,18-24,0819191423,cust0513@mail.example
+C0264,2025-10-23,Bangkok,,0864061832,cust0264@mail.example
+C0965,2026-01-03,Khon Kaen,25-34,0872659057,cust0965@mail.example
+C0465,2024-09-22,Bangkok,,0861657864,cust0465@mail.example
+C1077,2026-02-02,Chiang Mai,35-44,0850338246,cust1077@mail.example
+C0360,2025-08-21,Songkhla,35-44,0845063013,cust0360@mail.example
+C9022,2025-03-22,Songkhla,25-34,089-459-2802, cust0406@mail.example
+C0930,2026-01-13,bangkok,25-34,0881393947,cust0930@mail.example
+C1153,2026-02-02,Bangkok,25-34,0874468097,cust1153@mail.example
+C0334,2025-10-24,Chiang Mai,25-34,0819652850,cust0334@mail.example
+C0011,2025-05-14,Chonburi,18-24,,cust0011@mail.example
+C0739,2024-10-25,Bangkok,45+,0827318054,cust0739@mail.example
+C0471,2024-12-16,Nonthaburi,25-34,0852776583,cust0471@mail.example
+C0832,2024-09-09,Chiang Mai,35-44,0865159080,cust0832@mail.example
+C0033,2024-09-26,Bangkok,18-24,0887359426,cust0033@mail.example
+C0151,2024-08-09,Songkhla,25-34,0832724484,cust0151@mail.example
+C0414,2024-08-08,Songkhla,18-24,0829563157,cust0414@mail.example
+C0581,2024-01-15,Khon Kaen,25-34,0895244047,cust0581@mail.example
+C1094,2026-02-01,Chiang Mai,25-34,0832103909,cust1094@mail.example
+C1343,2026-02-09,Nonthaburi,45+,0814546517,cust1343@mail.example
+C0615,2024-04-04,Bangkok,35-44,0806743870,cust0615@mail.example
+C1015,2026-01-06,Chonburi,45+,0831653574,cust1015@mail.example
+C0090,2024-09-06,Bangkok,25-34,0832253793,cust0090@mail.example
+C1198,2026-03-05,Bangkok,35-44,082049795,cust1198@mail.example
+C0602,2025-03-06,Songkhla,45+,0841244888,cust0602@mail.example
+C0134,2024-10-28,Khonkaen,25-34,0866043913,cust0134@mail.example
+C0556,2024-05-06,Chonburi,18-24,0818285207,cust0556@mail.example
+C1032,2026-02-14,Bangkok,25-34,0806229442,cust1032@mail.example
+C0321,2024-04-19,Bangkok,35-44,0893657187,cust0321@mail.example
+C1243,2026-03-17,Bangkok,,0889313497,cust1243@mail.example
+C1224,2026-03-09,Bangkok,25-34,0881163092,cust1224@mail.example
+C0635,2024-09-25,Chonburi,18-24,0847376442,cust0635@mail.example
+C0553,2024-12-13,Khon Kaen,25-34,0889529877,cust0553@mail.example
+C9037,2024-04-24,Bangkok,35-44,087-313-6336,CUST0485@MAIL.EXAMPLE
+C0797,2024-02-23,Nonthaburi,35-44,0822426167,cust0797@mail.example
+C1175,2026-03-01,Bangkok,18-24,0838688225,cust1175@mail.example
+C0175,2024-05-13,Nonthaburi,35-44,0878894751,cust0175@mail.example
+C0767,2024-05-21,Songkhla,,0862972980,cust0767@mail.example
+C0246,2025-11-25,Chiang Mai,18-24,0851261531,cust0246@mail.example
+C1223,2026-03-03,Bangkok,18-24,0880113159,cust1223@mail.example
+C0146,2024-06-10,Nonthaburi,18-24,0871799991,cust0146@mail.example
+C0091,2024-05-17,Chiang Mai,18-24,0800365836,cust0091@mail.example
+C0683,2025-06-19,Chonburi,25-34,0857300776,cust0683@mail.example
+C0311,2025-08-08,Bangkok,18-24,0829009762,cust0311@mail.example
+C0094,2025-12-12,Nonthaburi,35-44,0840714136,cust0094@mail.example
+C1114,2026-02-02,Chiang Mai,35-44,0864877660,cust1114@mail.example
+C0925,2026-01-09,Songkhla,35-44,0873673630,cust0925@mail.example
+C1191,2026-03-07,Songkhla,35-44,0855482287,cust1191@mail.example
+C1036,2026-02-04,Chiangmai,18-24,0864594309,cust1036@mail.example
+C0244,2024-05-21,Bangkok,18-24,0861626863,cust0244@mail.example
+C0215,2024-02-10,Bangkok,25-34,0887337190,cust0215@mail.example
+C0999,2026-01-05,Songkhla,45+,0898918460,cust0999@mail.example
+C0854,2025-04-17,Chiang Mai,25-34,0849540808,cust0854@mail.example
+C0426,2025-05-18,Bangkok,35-44,0887652986,cust0426@mail.example
+C1239,2026-03-03,Chonburi,,0845852280,cust1239@mail.example
+C0227,2024-02-25,Bangkok,35-44,0815455607,cust0227@mail.example
+C1151,2026-02-05,Bangkok,35-44,0807073579,cust1151@mail.example
+C0001,2025-04-07,Khon Kaen,35-44,0853352739,cust0001@mail.example
+C0402,2025-07-25,Chonburi,18-24,0860480195,cust0402@mail.example
+C0085,2025-10-03,Khon Kaen,18-24,0850345730,cust0085@mail.example
+C0163,2024-02-12,Songkhla,25-34,0800328560,cust0163@mail.example
+C0115,2024-12-05,Nonthaburi,25-34,0805039558,cust0115@mail.example
+C0671,2024-12-19,Bangkok,35-44,0852224710,cust0671@mail.example
+C1079,2026-02-08,Khon Kaen,25-34,0840989668,cust1079@mail.example
+C0890,2024-10-18,Chonburi,25-34,0839532445,cust0890@mail.example
+C0626,2025-04-08,Khon Kaen,25-34,0893519008,cust0626@mail.example
+C0953,2026-01-03,Songkhla,18-24,0850804228,cust0953@mail.example
+C0808,2025-09-06,Chiang Mai,35-44,0892597159,cust0808@mail.example
+C0259,2025-01-22,Nonthaburi,18-24,0872820672,cust0259@mail.example
+C0625,2025-02-06,Khon Kaen,25-34,0870415973,cust0625@mail.example
+C0827,2025-11-05,Khon Kaen,18-24,,cust0827@mail.example
+C0235,2025-05-06,BKK,35-44,0808746016,cust0235@mail.example
+C0136,2025-08-21,Khon Kaen,45+,0863606402,cust0136@mail.example
+C0617,2024-11-24,Khonkaen,35-44,0814332507,cust0617@mail.example
+C0837,2025-07-18,Bangkok,18-24,,cust0837@mail.example
+C0843,2568-06-16,Chonburi,45+,0895627294,cust0843@mail.example
+C0960,2026-01-11,Khon Kaen,35-44,0812872365,cust0960@mail.example
+C0593,2024-11-14,Chiang Mai,18-24,0829159577,cust0593@mail.example
+C0344,2025-09-03,Songkhla,,0814142984,cust0344@mail.example
+C1164,2026-02-23,Bangkok,25-34,0863539329,cust1164@mail.example
+C0294,2025-12-03,Chiang Mai,,0863971944,cust0294@mail.example
+C0365,2024-03-01,bangkok,35-44,0899320807,cust0365@mail.example
+C0179,2025-04-24,Bangkok,35-44,0869843505,cust0179@mail.example
+C0660,2024-09-29,Songkhla,25-34,0879169673,cust0660@mail.example
+C0997,2026-01-08,Khon Kaen,35-44,0846055437,cust0997@mail.example
+C0015,31/03/2024,Songkhla,25-34,0858277588,cust0015@mail.example
+C0166,2024-01-10,Chiang Mai,18-24,0835357707,cust0166@mail.example
+C0060,2024-06-01,Chonburi,25-34,0849733420,cust0060@mail.example
+C0710,2024-11-17,Chonburi,45+,0872382552,cust0710@mail.example
+C0677,2025-09-16,Bangkok,18-24,0896986745,cust0677@mail.example
+C0781,2024-06-09,Bangkok,,0852196972,cust0781@mail.example
+C0425,2024-06-13,Chiang Mai,35-44,0820332444,cust0425@mail.example
+C0293,2024-12-18,Chiang Mai,45+,0864275084,cust0293@mail.example
+C1066,2026-02-02,Khon Kaen,25-34,0819878745,cust1066@mail.example
+C1260,2026-03-10,Bangkok,45+,0843806849,cust1260@mail.example
+C0330,2024-09-05,Nonthaburi,25-34,0892091967,cust0330@mail.example
+C0430,2024-02-24,Chonburi,25-34,0864003249,cust0430@mail.example
+C1013,2026-01-08,Chiang Mai,45+,0883295393,cust1013@mail.example
+C0080,2024-05-04,Nonthaburi,45+,0854890315,cust0080@mail.example
+C1053,2026-02-09,Chonburi,35-44,0843987377,cust1053@mail.example
+C0938,2026-01-08,Nonthaburi,35-44,0866966926,cust0938@mail.example
+C0835,2025-08-04,Bangkok,25-34,0811791826,cust0835@mail.example
+C0750,2025-08-31,Nonthaburi,18-24,0817954948,cust0750@mail.example
+C0891,2025-07-03,Nonthaburi,18-24,0870636175,cust0891@mail.example
+C0255,2025-08-20,nonthaburi,18-24,0891789139,cust0255@mail.example
+C9016,12/03/2025,Bangkok,25-34,089-253-3903, cust0397@mail.example
+C1109,2026-02-01,Chonburi,35-44,0850242767,cust1109@mail.example
+C0137,2024-11-21,Bangkok,45+,0882889248,cust0137@mail.example
+C0853,2025-04-16,Nonthaburi,18-24,0880855686,cust0853@mail.example
+C0724,2025-07-19,Nonthaburi,35-44,0829047812,cust0724@mail.example
+C0860,2024-09-21,Bangkok,25-34,0886722056,cust0860@mail.example
+C0970,2026-01-03,Nonthaburi,18-24,0826434633,cust0970@mail.example
+C0497,2024-12-04,Bangkok,45+,086440282,cust0497@mail.example
+C0951,2026-01-04,BKK,18-24,0857335751,cust0951@mail.example
+C0806,2024-04-01,Bangkok,25-34,,cust0806@mail.example
+C0130,2025-09-17,Chiang Mai,35-44,0834256381,cust0130@mail.example
+C0338,2025-11-09,Khon Kaen,45+,0894764428,cust0338@mail.example
+C0041,2025-09-24,Nonthaburi,25-34,0826911226,cust0041@mail.example
+C0609,2024-01-11,nonthaburi,25-34,0821524745,cust0609@mail.example
+C0196,2025-03-04,Chonburi,25-34,0803574721,cust0196@mail.example
+C0910,2026-01-01,Bangkok,35-44,0810723367,cust0910@mail.example
+C0585,2024-02-15,Nonthaburi,35-44,0818529428,cust0585@mail.example
+C0104,2024-12-10,Bangkok,25-34,0887328716,cust0104@mail.example
+C1304,2026-03-22,Bangkok,18-24,0891975500,cust1304@mail.example
+C1318,2026-01-21,Khonkaen,25-34,0855277664,cust1318@mail.example
+C0720,2025-07-12,Bangkok,25-34,0851672588,cust0720@mail.example
+C0885,2025-02-19,Bangkok,25-34,0860574937,cust0885@mail.example
+C0777,2025-06-23,Chiang Mai,25-34,0863818120,cust0777@mail.example
+C0850,2024-07-16,Bangkok,35-44,0803484402,cust0850@mail.example
+C0895,2024-09-12,Bangkok,35-44,0891409973,cust0895@mail.example
+C0228,2025-01-12,Chiang Mai,25-34,0819593112,cust0228@mail.example
+C1328,2026-01-12,Songkhla,18-24,0852362242,cust1328@mail.example
+C0127,2024-04-24,Bangkok ,25-34,0887791201,cust0127@mail.example
+C0406,2025-03-22,Songkhla,25-34,089459280,cust0406@mail.example
+C0776,2025-03-09,Bangkok,45+,0875535951,cust0776@mail.example
+C0822,2024-10-05,Nonthaburi,,088079521,cust0822@mail.example
+C0712,2025-03-26,Nonthaburi,18-24,0810902554,cust0712@mail.example
+C1332,2026-02-04,Khon Kaen,45+,0885192240,cust1332@mail.example
+C1061,2026-02-14,Bangkok,25-34,0890202090,cust1061@mail.example
+C0304,2025-12-23,Bangkok,,0895994035,cust0304@mail.example
+C0268,2025-03-24,nonthaburi,35-44,0827486580,cust0268@mail.example
+C0546,2024-08-31,Nonthaburi,45+,0877488234,cust0546@mail.example
+C0213,2024-03-10,Chiang Mai,18-24,0896059680,cust0213@mail.example
+C0897,2024-03-03,Bangkok ,35-44,0813663369,cust0897@mail.example
+C0917,2026-01-12,Nonthaburi,35-44,0877973978,cust0917@mail.example
+C0676,2025-09-10,Khon Kaen,,0849964226,cust0676@mail.example
+C0815,2025-02-25,Chonburi,25-34,0894040934,cust0815@mail.example
+C0343,2024-08-14,Khon Kaen,25-34,0895332376,cust0343@mail.example
+C0550,2025-09-22,Songkhla,18-24,0880870011,cust0550@mail.example
+C0967,2026-01-13,Bangkok,25-34,0856108178,cust0967@mail.example
+C0296,2025-10-02,Chiang Mai,25-34,0818206876,cust0296@mail.example
+C0696,2024-12-25,Nonthaburi,35-44,0870761523,cust0696@mail.example
+C0074,2024-09-18,Nonthaburi,18-24,0891256690,cust0074@mail.example
+C0606,2025-09-02,Nonthaburi,35-44,0812586818,cust0606@mail.example
+C0105,2024-10-29,Bangkok,18-24,0826247841,cust0105@mail.example
+C0646,2025-04-25,Khon Kaen,18-24,0862103616,cust0646@mail.example
+C9020,2026-01-03,Bangkok,35-44,083-842-9000, cust0981@mail.example
+C1041,2026-02-03,Chonburi,25-34,0871366818,cust1041@mail.example
+C0440,2025-07-20,Nonthaburi,45+,0818043982,cust0440@mail.example
+C1020,2026-01-03,Nonthaburi,35-44,,cust1020@mail.example
+C0092,2025-05-14,Nonthaburi,35-44,0873563876,cust0092@mail.example
+C1113,2026-02-06,nonthaburi,35-44,0844016816,cust1113@mail.example
+C1235,2026-03-15,Chonburi,25-34,0878896451,cust1235@mail.example
+C0909,2026-01-25,Chiang Mai,25-34,0878448324,cust0909@mail.example
+C0103,2025-07-18,Bangkok,25-34,0885584805,cust0103@mail.example
+C0239,2025-03-17,Chonburi,25-34,0809185357,cust0239@mail.example
+C1202,2026-03-01,Chonburi,,0807677733,cust1202@mail.example
+C0943,2026-01-02,Chonburi,25-34,0855687334,cust0943@mail.example
+C0939,2026-01-14,Bangkok,18-24,0816413526,cust0939@mail.example
+C0006,2024-03-01,Chonburi,25-34,,cust0006@mail.example
+C1280,2026-03-09,Nonthaburi,25-34,0850174818,cust1280@mail.example
+C0966,2026-01-06,Bangkok,,0825571737,cust0966@mail.example
+C0019,2024-03-21,Nonthaburi,25-34,0868168761,cust0019@mail.example
+C0122,2024-04-24,Chiang Mai,18-24,0892841930,cust0122@mail.example
+C0662,2025-09-20,Bangkok,35-44,0863497612,cust0662@mail.example
+C1190,2026-03-05,Khon Kaen,18-24,0876412688,cust1190@mail.example
+C0275,2024-10-08,Chiang Mai,25-34,0813459079,cust0275@mail.example
+C0434,2025-06-19,Khon Kaen,45+,0863771065,cust0434@mail.example
+C0812,2024-10-20,Bangkok,18-24,0836046263,cust0812@mail.example
+C1319,2026-03-24,Bangkok,35-44,0893471007,cust1319@mail.example
+C1333,2026-01-22,Bangkok,25-34,0836230892,cust1333@mail.example
+C0182,01/07/2025,Nonthaburi,18-24,0821247259,cust0182@mail.example
+C0185,2025-07-01,Nonthaburi,25-34,0874776309,cust0185@mail.example
+C0407,2025-11-29,Songkhla,25-34,,cust0407@mail.example
+C0866,2024-05-05,Chonburi,18-24,084475628,cust0866@mail.example
+C0521,2024-08-27,Bangkok,45+,0857468454,cust0521@mail.example
+C1004,2026-01-03,Chonburi,35-44,0808963690,cust1004@mail.example
+C0381,2025-01-05,Bangkok,35-44,0899327417,cust0381@mail.example
+C0428,2025-05-14,Chonburi,45+,0822442098,cust0428@mail.example
+C0079,2024-03-28,Chonburi,25-34,0821993484,cust0079@mail.example
+C1010,2026-01-17,Songkhla,18-24,0854959970,cust1010@mail.example
+C9027,2026-02-01,Chiang Mai,25-34,083-442-7150,CUST1140@MAIL.EXAMPLE
+C0608,2025-02-05,Bangkok,35-44,0866766338,cust0608@mail.example
+C1254,2026-03-01,Nonthaburi,,0883432565,cust1254@mail.example
+C9040,2025-07-01,Nonthaburi,25-34,087-477-6309, cust0185@mail.example
+C1286,2026-03-05,Songkhla,45+,0880730568,cust1286@mail.example
+C1058,2026-02-10,Bangkok,25-34,0881330853,cust1058@mail.example
+C1092,2026-02-18,Songkhla,35-44,0893941667,cust1092@mail.example
+C1102,2026-02-05,Songkhla,,0841647727,cust1102@mail.example
+C1130,2026-02-10,Bangkok,18-24,0856752689,cust1130@mail.example
+C1241,2026-03-15,Nonthaburi,45+,0833473233,cust1241@mail.example
+C0959,2026-01-10,Chiang Mai,25-34,0808974994,cust0959@mail.example
+C0560,2024-02-03,Bangkok,25-34,0823521760,cust0560@mail.example
+C0847,10/06/2025,Chonburi,18-24,0895080650,cust0847@mail.example
+C0691,2024-05-04,Chonburi,18-24,0841021253,cust0691@mail.example
+C9004,2024-12-24,chiang mai,25-34,086-989-6681, cust0711@mail.example
+C1317,2026-02-23,Chonburi,18-24,0880477058,cust1317@mail.example
+C0437,2024-06-21,Chiang Mai,18-24,0874692396,cust0437@mail.example
+C0491,2025-02-05,Chiang Mai,18-24,0872922665,cust0491@mail.example
+C0563,2025-09-25,Bangkok ,35-44,0805227448,cust0563@mail.example
+C1296,2026-03-11,Chiang Mai,18-24,0831155807,cust1296@mail.example
+C0070,2568-12-25,Chiang Mai,,0812945172,cust0070@mail.example
+C0809,2025-07-24,Chiang Mai,25-34,0832683016,cust0809@mail.example
+C1185,02/03/2026,Bangkok,35-44,0880464540,cust1185@mail.example
+C0012,2025-05-30,Bangkok,18-24,0868811723,cust0012@mail.example
+C0145,2024-07-10,Chiang Mai,,0882425001,cust0145@mail.example
+C0918,17/01/2026,Khonkaen,45+,0887240497,cust0918@mail.example
+C0640,2024-11-12,Chonburi,18-24,0892254443,cust0640@mail.example
+C0177,2025-12-11,Chiang Mai,45+,0888980863,cust0177@mail.example
+C0995,2026-01-06,BKK,25-34,0860829697,cust0995@mail.example
+C0441,2024-07-28,Chiang Mai,45+,0836641918,cust0441@mail.example
+C0522,2025-11-14,Khon Kaen,18-24,0876612043,cust0522@mail.example
+C9033,2025-05-08,Bangkok,25-34,082-075-8714,CUST0351@MAIL.EXAMPLE
+C1005,2026-01-09,Bangkok,35-44,0846368376,cust1005@mail.example
+C0144,2024-01-18,Bangkok,25-34,0867238057,cust0144@mail.example
+C0754,2024-05-27,Khon Kaen,25-34,0804301192,cust0754@mail.example
+C0520,2024-02-29,Bangkok,25-34,0850488659,cust0520@mail.example
+C0823,2025-02-13,Bangkok,35-44,0898313955,cust0823@mail.example
+C0429,2025-10-02,Khon Kaen,25-34,0893599710,cust0429@mail.example
+C0613,2024-05-18,Bangkok,,0889731145,cust0613@mail.example
+C1033,2026-02-18,Nonthaburi,18-24,,cust1033@mail.example
+C0157,2025-04-10,chiang mai,25-34,0855189330,cust0157@mail.example
+C0540,2025-06-09,Chonburi,35-44,0810888969,cust0540@mail.example
+C0462,2025-12-10,Chiang Mai,25-34,0864621994,cust0462@mail.example
+C0577,2025-03-21,Nonthaburi,25-34,0839682219,cust0577@mail.example
+C0256,2024-02-20,Bangkok,25-34,0873246994,cust0256@mail.example
+C0980,2026-01-08,Chiang Mai,25-34,0856423017,cust0980@mail.example
+C1186,2026-03-03,Bangkok,45+,0800536803,cust1186@mail.example
+C1007,2026-01-02,Chonburi,25-34,0859020585,cust1007@mail.example
+C0561,2025-09-17,Bangkok,35-44,0881662316,cust0561@mail.example
+C0209,2025-05-03,Nonthaburi,35-44,0891059031,cust0209@mail.example
+C0911,2026-01-14,Nonthaburi,18-24,0886614052,cust0911@mail.example
+C0002,2024-01-06,Chiang Mai,25-34,0898334864,cust0002@mail.example
+C0270,2024-04-07,Khon Kaen,45+,0861724184,cust0270@mail.example
+C0266,2024-10-20,Chonburi,35-44,0849677606,cust0266@mail.example
+C0915,2026-01-06,Bangkok,25-34,0844404912,cust0915@mail.example
+C0231,2024-11-24,Nonthaburi,18-24,0896342414,cust0231@mail.example
+C9030,2024-12-27,Chiang Mai,25-34,083-401-6315, cust0340@mail.example
+C1120,2026-02-07,Bangkok ,45+,0879709757,cust1120@mail.example
+C9025,2026-01-09,Bangkok,35-44,084-636-8376,CUST1005@MAIL.EXAMPLE
+C0865,2024-05-17,Khon Kaen,25-34,0838316673,cust0865@mail.example
+C1067,2026-02-09,Nonthaburi,45+,086860112,cust1067@mail.example
+C0874,2025-05-29,Nonthaburi,25-34,0826734826,cust0874@mail.example
+C1264,2026-03-03,Chiang Mai,,0828979498,cust1264@mail.example
+C0399,2024-08-22,Nonthaburi,18-24,0821337885,cust0399@mail.example
+C1289,2026-03-02,Chonburi,35-44,0814466923,cust1289@mail.example
+C0046,2024-03-15,Bangkok,25-34,0860348250,cust0046@mail.example
+C0162,2025-05-12,Nonthaburi,18-24,0885985736,cust0162@mail.example
+C0992,2026-01-02,Khon Kaen,25-34,0842610860,cust0992@mail.example
+C0728,2025-02-08,Nonthaburi,25-34,0837464484,cust0728@mail.example
+C0630,2025-05-06,Chiang Mai,18-24,0845426475,cust0630@mail.example
+C0289,2024-01-31,Nonthaburi,18-24,0815488287,cust0289@mail.example
+C1060,2026-02-03,Bangkok,18-24,0824609055,cust1060@mail.example
+C9014,2025-02-04,Bangkok,25-34,083-768-0409, cust0180@mail.example
+C0576,2025-01-26,Nonthaburi,25-34,0874525869,cust0576@mail.example
+C0851,2025-05-12,Chonburi,18-24,0807197632,cust0851@mail.example
+C0912,2026-01-11,bangkok,35-44,0870390173,cust0912@mail.example
+C1255,2026-03-02,Nonthaburi,,086998286,cust1255@mail.example
+C1282,2026-03-01,Chiang Mai,35-44,0870073901,cust1282@mail.example
+C0933,2026-01-14,Bangkok,25-34,0864891432,cust0933@mail.example
+C1101,2026-02-18,Songkhla,35-44,0804905645,cust1101@mail.example
+C1208,2026-03-11,Chonburi,45+,0883852051,cust1208@mail.example
+C0248,2025-03-15,chiang mai,25-34,0813038213,cust0248@mail.example
+C0477,2568-08-09,Bangkok,18-24,0834573006,cust0477@mail.example
+C0086,2024-06-09,Bangkok,,0809539566,cust0086@mail.example
+C0470,2025-04-03,Bangkok,25-34,0896528346,cust0470@mail.example
+C0226,2024-03-23,Chonburi,25-34,,cust0226@mail.example
+C0775,2025-04-04,Bangkok,18-24,085847917,cust0775@mail.example
+C0332,2024-01-27,Songkhla,45+,0882022977,cust0332@mail.example
+C0234,2025-08-01,Chiang Mai,25-34,0841822528,cust0234@mail.example
+C0589,2025-06-03,BKK,25-34,0886968523,cust0589@mail.example
+C0476,2024-08-19,Chiang Mai,25-34,0885416917,cust0476@mail.example
+C1285,2026-03-17,Bangkok,25-34,0845604960,cust1285@mail.example
+C0600,2024-07-21,Bangkok,45+,0835110808,cust0600@mail.example
+C0422,2025-12-31,Songkhla,25-34,0833262733,cust0422@mail.example
+C0183,2024-01-10,Chonburi,45+,0862837226,cust0183@mail.example
+C0989,2026-01-24,BKK,18-24,0808421906,cust0989@mail.example
+C1001,2026-01-01,Chiang Mai,18-24,0806132747,cust1001@mail.example
+C0050,2025-08-04,Khon Kaen,35-44,0822212876,cust0050@mail.example
+C1324,2026-02-26,Nonthaburi,35-44,0859258008,cust1324@mail.example
+C1030,2026-01-01,Chiang Mai,18-24,0819565842,cust1030@mail.example
+C0530,2025-09-22,Chiang Mai,,0870545465,cust0530@mail.example
+C1259,2026-03-01,Chonburi,45+,,cust1259@mail.example
+C0487,2025-02-25,Nonthaburi,18-24,0880502935,cust0487@mail.example
+C0498,2024-05-09,Chonburi,45+,0808352401,cust0498@mail.example
+C0107,2025-09-26,nonthaburi,18-24,0889981804,cust0107@mail.example
+C0444,2025-08-11,Bangkok,25-34,0854679888,cust0444@mail.example
+C0647,2025-12-08,Songkhla,18-24,0872753847,cust0647@mail.example
+C1037,03/02/2026,Chiang Mai,25-34,0875813307,cust1037@mail.example
+C0727,2025-06-20,bangkok,25-34,0817086922,cust0727@mail.example
+C0191,2024-05-07,Bangkok,18-24,0887558336,cust0191@mail.example
+C0283,2025-06-26,Bangkok,45+,0837047571,cust0283@mail.example
+C0030,2025-12-03,Bangkok,25-34,0858016096,cust0030@mail.example
+C0170,2024-07-29,Chiang Mai,25-34,0810413031,cust0170@mail.example
+C1002,04/01/2026,Chiang Mai,25-34,,cust1002@mail.example
+C1205,2026-03-07,Bangkok,,0883736395,cust1205@mail.example
+C0101,2024-01-15,Bangkok,25-34,0807608710,cust0101@mail.example
+C0198,2025-05-11,Khon Kaen,,0876861771,cust0198@mail.example
+C0496,2024-12-16,Chiang Mai,25-34,0835217013,cust0496@mail.example
+C0648,2025-05-19,Bangkok,25-34,0862401943,cust0648@mail.example
+C0988,2026-01-01,Chonburi,18-24,0846778523,cust0988@mail.example
+C0045,2025-09-23,Bangkok,25-34,0881391740,cust0045@mail.example
+C0711,2024-12-24,Chiang Mai,25-34,0869896681,cust0711@mail.example
+C0374,2024-06-28,Bangkok,25-34,0824101235,cust0374@mail.example
+C0679,2024-03-22,Chiang Mai,18-24,0829803622,cust0679@mail.example
+C0567,2024-05-15,Chonburi,35-44,0894635417,cust0567@mail.example
+C0848,2024-09-12,Bangkok,25-34,0854513769,cust0848@mail.example
+C0461,2024-10-03,Bangkok,25-34,0857307068,cust0461@mail.example
+C1156,2026-02-05,Songkhla,25-34,0879841555,cust1156@mail.example
+C0040,2025-06-07,Chiangmai,35-44,0889783211,cust0040@mail.example
+C0435,2024-08-16,Nonthaburi,18-24,0879237183,cust0435@mail.example
+C0974,01/01/2026,Songkhla,25-34,0826850947,cust0974@mail.example
+C1240,2026-03-03,Chonburi,25-34,0881072456,cust1240@mail.example
+C1008,2026-01-20,Bangkok,25-34,0860497799,cust1008@mail.example
+C0457,2024-02-04,Bangkok,18-24,0881408582,cust0457@mail.example
+C0261,2024-07-08,Songkhla,18-24,,cust0261@mail.example
+C0036,2024-05-14,Bangkok,18-24,0859148938,cust0036@mail.example
+C0828,2567-10-29,Chonburi,35-44,0891031104,cust0828@mail.example
+C0310,2024-10-27,Nonthaburi,35-44,0815059813,cust0310@mail.example
+C0277,2025-04-27,Chiangmai,35-44,0859101485,cust0277@mail.example
+C0637,2024-11-16,Chiang Mai,25-34,0832287217,cust0637@mail.example
+C0655,2025-10-26,Chonburi,25-34,0839148607,cust0655@mail.example
+C0623,2025-07-03,Chiang Mai,18-24,0853571720,cust0623@mail.example
+C0845,2024-09-29,Bangkok,25-34,0809405779,cust0845@mail.example
+C0394,2024-04-28,Songkhla,,0800349983,cust0394@mail.example
+C0108,2024-07-27,Songkhla,35-44,0818483803,cust0108@mail.example
+C0350,2024-03-25,Khon Kaen,25-34,0855891915,cust0350@mail.example
+C0525,2025-02-06,Songkhla,35-44,0875892046,cust0525@mail.example
+C0785,2024-04-19,Chiang Mai,45+,0898453751,cust0785@mail.example
+C0048,2025-12-09,Bangkok,45+,,cust0048@mail.example
+C0204,2024-06-06,Chonburi,25-34,0801636299,cust0204@mail.example
+C0022,2024-01-07,Chonburi,25-34,0889753952,cust0022@mail.example
+C0403,22/02/2025,Bangkok,25-34,0847749097,cust0403@mail.example
+C1108,2026-02-15,Songkhla,,0880748536,cust1108@mail.example
+C1155,2026-02-01,bangkok,18-24,0848692753,cust1155@mail.example
+C0990,2026-01-01,Bangkok,25-34,0814277071,cust0990@mail.example
+C0742,2024-03-01,Bangkok,25-34,0875851404,cust0742@mail.example
+C1311,2026-03-18,Chonburi,25-34,0879068441,cust1311@mail.example
+C1148,2026-02-11,Chonburi,45+,0839527031,cust1148@mail.example
+C0034,2025-06-12,Songkhla,25-34,0888767691,cust0034@mail.example
+C0788,2024-02-29,Khonkaen,25-34,0862311527,cust0788@mail.example
+C0924,2026-01-05,Chiang Mai,25-34,0840915120,cust0924@mail.example
+C1044,2026-02-01,Khon Kaen,25-34,0889684870,cust1044@mail.example
+C1364,2026-01-22,Bangkok,45+,0832717920,cust1364@mail.example
+C1244,2026-03-06,Bangkok,35-44,0804592523,cust1244@mail.example
+C0580,2024-12-04,Chiangmai,25-34,0800535863,cust0580@mail.example
+C0482,2024-09-28,Nonthaburi,25-34,0842634885,cust0482@mail.example
+C0932,2026-01-13,Bangkok,25-34,0895218607,cust0932@mail.example
+C0357,2024-04-03,Nonthaburi,25-34,0824402287,cust0357@mail.example
+C1249,2026-03-18,Bangkok,,0836973454,cust1249@mail.example
+C0760,2025-09-29,Bangkok,25-34,0894278772,cust0760@mail.example
+C0093,2024-03-22,Chonburi,18-24,0820691440,cust0093@mail.example
+C1176,2026-03-02,Bangkok,25-34,0852416240,cust1176@mail.example
+C1342,2026-02-15,Bangkok,35-44,0880665864,cust1342@mail.example
+C0804,2024-08-21,Chonburi,35-44,0868049995,cust0804@mail.example
+C0746,2025-01-26,Songkhla,,0899553074,cust0746@mail.example
+C0280,2024-02-15,Khonkaen,45+,0800600922,cust0280@mail.example
+C0765,2025-04-01,Khon Kaen,45+,0841203206,cust0765@mail.example
+C0605,2025-08-05,Chonburi,45+,0813309928,cust0605@mail.example
+C9038,2026-02-01,Chiang Mai,25-34,085-922-5369, cust1132@mail.example
+C9009,2026-02-01,Bangkok,,084-869-2753,CUST1155@MAIL.EXAMPLE
+C0401,2567-12-03,Bangkok,18-24,0840270468,cust0401@mail.example
+C0258,2024-04-25,Chonburi,25-34,0827980695,cust0258@mail.example
+C0945,2026-01-11,Khon Kaen,45+,0840275646,cust0945@mail.example
+C1097,2026-02-03,Bangkok,25-34,0895400604,cust1097@mail.example
+C1220,2026-03-07,Songkhla,25-34,0864471814,cust1220@mail.example
+C1162,2026-02-02,Chonburi,25-34,0818125589,cust1162@mail.example
+C0495,2025-11-12,Bangkok,25-34,0842689217,cust0495@mail.example
+C0773,2024-07-05,Bangkok,45+,0893779190,cust0773@mail.example
+C0551,2025-11-15,Nonthaburi,25-34,,cust0551@mail.example
+C0202,2024-04-18,Nonthaburi,18-24,0892030421,cust0202@mail.example
+C0313,2024-12-28,Bangkok,25-34,0823341914,cust0313@mail.example
+C0291,2024-11-10,Khon Kaen,18-24,0885012479,cust0291@mail.example
+C1214,2026-03-05,Chiang Mai,25-34,,cust1214@mail.example
+C0764,2025-06-07,Chonburi,18-24,0864062046,cust0764@mail.example
+C1137,2026-02-04,Khon Kaen,25-34,0835804833,cust1137@mail.example
+C0950,2026-01-11,Songkhla,25-34,0861103583,cust0950@mail.example
+C0184,2025-08-05,Chonburi,25-34,0863543453,cust0184@mail.example
+C1177,2026-03-07,Bangkok,25-34,,cust1177@mail.example
+C1350,2026-03-19,Khon Kaen,35-44,0826795628,cust1350@mail.example
+C1069,2026-02-01,Bangkok,35-44,0860692997,cust1069@mail.example
+C1031,2026-02-07,Chiang Mai,25-34,0887678437,cust1031@mail.example
+C0251,2024-12-03,Bangkok,18-24,0832590671,cust0251@mail.example
+C0824,2025-10-16,Chonburi,18-24,0886942485,cust0824@mail.example
+C1100,2026-02-12,Chonburi,18-24,0821099854,cust1100@mail.example
+C0941,2026-01-01,Nonthaburi,18-24,0858994008,cust0941@mail.example
+C0392,2025-08-10,Nonthaburi,45+,0855568371,cust0392@mail.example
+C1093,2026-02-16,Bangkok,25-34,0850001952,cust1093@mail.example
+C1192,2026-03-05,Chonburi,25-34,0830870553,cust1192@mail.example
+C0905,2026-01-03,Bangkok ,25-34,0820712128,cust0905@mail.example
+C0731,2025-02-25,Bangkok,18-24,0866242254,cust0731@mail.example
+C0555,2024-08-28,Chiang Mai,18-24,0834942732,cust0555@mail.example
+C0367,2025-07-03,Chonburi,25-34,0843009810,cust0367@mail.example
+C0346,2025-07-13,Bangkok,18-24,0822512904,cust0346@mail.example
+C0536,2025-03-15,Bangkok,25-34,0888811971,cust0536@mail.example
+C1210,2026-03-01,Bangkok,18-24,0864652715,cust1210@mail.example
+C9008,2026-02-07,Songkhla,25-34,087-841-9713, cust1048@mail.example
+C0920,2026-01-13,Bangkok,18-24,0823718232,cust0920@mail.example
+C0212,2024-04-22,Songkhla,25-34,0844157529,cust0212@mail.example
+C0503,2025-08-25,Nonthaburi,18-24,0820958537,cust0503@mail.example
+C0538,2025-12-12,Khon Kaen,35-44,0862836081,cust0538@mail.example
+C1221,2026-03-05,Chiang Mai,35-44,,cust1221@mail.example
+C0176,2025-01-14,Khon Kaen,35-44,0829726704,cust0176@mail.example
